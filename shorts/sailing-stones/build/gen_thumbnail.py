@@ -1,4 +1,4 @@
-"""Shorts thumbnail (1080x1920): the S13 still (the stone circle under the Milky Way) with the title."""
+"""Shorts thumbnail (1080x1920): the S01 still (a lone rock and its trail on the dry lake bed) with the title."""
 import os
 import subprocess
 
@@ -10,13 +10,13 @@ from prep_footage import still
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "..", "thumbnail")
 
-# title chosen by the user before the thumbnail was made: 「스톤헨지 돌은 어디서 왔을까?」
-# the stones sit in the lower half of the still, so the title goes on the night sky above them
+# title chosen by the user before the thumbnail was made: 「사막에서 혼자 움직이는 돌의 정체」
+# the rock sits in the lower half of the still, so the title goes on the sky above it
 body = (
     shade()
-    + head("스톤헨지 돌은", 540, 440, 130)
-    + head("어디서 왔을까?", 540, 610, 124, GOLD)
-    + pill("700km 밖에서 온 돌도 있다", 540, 770, 54, RED, "#ffffff")
+    + head("사막에서 혼자", 540, 400, 124)
+    + head("움직이는 돌의 정체", 540, 570, 116, GOLD)
+    + pill("60년 수수께끼 · 데스밸리", 540, 730, 54, RED, "#ffffff")
 )
 
 
@@ -29,7 +29,7 @@ def main():
         subprocess.run(["vectorcraft-cli", "convert", src, os.path.join(OUT, f"thumbnail.{ext}")],
                        check=True, capture_output=True)
     png = os.path.join(OUT, "thumbnail.png")
-    Image.alpha_composite(still("S13"), Image.open(png).convert("RGBA")).convert("RGB").save(png)
+    Image.alpha_composite(still("S01"), Image.open(png).convert("RGBA")).convert("RGB").save(png)
     print("wrote", OUT)
 
 

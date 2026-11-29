@@ -1,0 +1,638 @@
+{
+ "duration": 57,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "S01",
+   "start": 0.0,
+   "end": 5.25,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S01"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "t1",
+     "anim": {
+      "type": "pop",
+      "at": 0.15,
+      "anchor": [
+       540,
+       310
+      ]
+     }
+    },
+    {
+     "name": "t2",
+     "anim": {
+      "type": "stamp",
+      "at": 2.9,
+      "anchor": [
+       540,
+       450
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "start": 5.25,
+   "end": 8.65,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/trail.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "t",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "start": 8.65,
+   "end": 12.25,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/bigrock.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.8
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "w",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "start": 12.25,
+   "end": 15.65,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/curves.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "c",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "start": 15.65,
+   "end": 22.25,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "S05_a",
+      "z": [
+       104,
+       112
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 6.8
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "q",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "start": 22.25,
+   "end": 29.55,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/moment.jpg",
+      "z": [
+       100,
+       110
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 7.5
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "gps",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "start": 29.55,
+   "end": 33.75,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "S11_b",
+      "z": [
+       104,
+       112
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 4.4
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "t",
+     "anim": {
+      "type": "pop",
+      "at": 0.2,
+      "anchor": [
+       540,
+       440
+      ]
+     }
+    },
+    {
+     "name": "w",
+     "anim": {
+      "type": "slideL",
+      "at": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "start": 33.75,
+   "end": 37.85,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S08"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "p",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "start": 37.85,
+   "end": 41.45,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/iceRock.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.8
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "s",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 41.45,
+   "end": 44.95,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/icePanels.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.7
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "i",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 44.95,
+   "end": 48.35,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/sunrise.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "r",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 48.35,
+   "end": 51.55,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/trail.jpg",
+      "z": [
+       112,
+       122
+      ],
+      "pan": [
+       0,
+       60
+      ],
+      "dur": 3.4
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "ans",
+     "anim": {
+      "type": "stamp",
+      "at": 0.8,
+      "anchor": [
+       540,
+       1080
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 51.55,
+   "end": 57.0,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S13"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "t",
+     "anim": {
+      "type": "pop",
+      "at": 0.15,
+      "anchor": [
+       540,
+       300
+      ]
+     }
+    },
+    {
+     "name": "sub",
+     "anim": {
+      "type": "pop",
+      "at": 0.4,
+      "anchor": [
+       540,
+       490
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.1,
+   "end": 2.8,
+   "text": "사람도 동물도 없는 사막에서\n돌이 혼자 움직였어요"
+  },
+  {
+   "start": 2.9,
+   "end": 5.1,
+   "text": "미국 데스밸리의\n레이스트랙 플라야예요"
+  },
+  {
+   "start": 5.4,
+   "end": 8.5,
+   "text": "바닥엔 돌이 지나간 자국이\n수백 미터씩 남아 있죠"
+  },
+  {
+   "start": 8.8,
+   "end": 12.1,
+   "text": "큰 돌은 300kg이 넘는데,\n움직이는 걸 본 사람은 없었어요"
+  },
+  {
+   "start": 12.4,
+   "end": 15.5,
+   "text": "자국은 휘어지고, 꺾이고,\n나란히 가기도 했죠"
+  },
+  {
+   "start": 15.8,
+   "end": 18.2,
+   "text": "그래서 60년 넘게\n온갖 주장이 나왔어요"
+  },
+  {
+   "start": 18.3,
+   "end": 22.1,
+   "text": "강한 바람, 미끄러운 진흙,\n자기장, 심지어 외계인까지요"
+  },
+  {
+   "start": 22.4,
+   "end": 26.1,
+   "text": "2011년, 과학자들이\n돌에 GPS를 달고 카메라를 세웠어요"
+  },
+  {
+   "start": 26.2,
+   "end": 29.4,
+   "text": "그리고 2013년 12월,\n드디어 돌이 움직이는 순간을 찍었죠"
+  },
+  {
+   "start": 29.7,
+   "end": 33.6,
+   "text": "비밀은 얇은 얼음이었어요.\n겨울비로 생긴 얕은 물이 밤새 얼었다가"
+  },
+  {
+   "start": 33.9,
+   "end": 37.7,
+   "text": "햇볕에 깨진 얼음판을 약한 바람이 밀자,\n얼음이 돌을 민 거예요"
+  },
+  {
+   "start": 38.0,
+   "end": 41.3,
+   "text": "1분에 몇 미터씩,\n200미터 넘게 간 돌도 있었죠"
+  },
+  {
+   "start": 41.6,
+   "end": 44.8,
+   "text": "얼음 두께는 겨우 몇 mm,\n바람은 산들바람 정도였어요"
+  },
+  {
+   "start": 45.1,
+   "end": 48.2,
+   "text": "이런 날씨가 흔치 않아서\n수십 년 동안 아무도 못 본 거예요"
+  },
+  {
+   "start": 48.5,
+   "end": 51.4,
+   "text": "범인은 외계인이 아니라\n얼음과 바람이었던 거죠"
+  },
+  {
+   "start": 51.7,
+   "end": 54.3,
+   "text": "더 많은 미스터리가 궁금하다면\n구독해 주세요"
+  }
+ ]
+}

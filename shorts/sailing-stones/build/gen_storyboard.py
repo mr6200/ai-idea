@@ -31,7 +31,7 @@ def main():
             f'<div class="row nar"><b>내레이션</b>{html.escape(" / ".join(lines))}</div></div></div>')
     page = f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>스톤헨지 콘티</title>
+<title>움직이는 돌 콘티</title>
 <style>
   :root {{ --bg:#16181c; --card:#22252b; --ink:#f2f2f2; --muted:#f2c14e; --line:#3a3f48; }}
   body {{ margin:0; background:var(--bg); color:var(--ink); font-family:"Do Hyeon","WenQuanYi Zen Hei","Noto Sans KR",sans-serif; }}
@@ -46,8 +46,8 @@ def main():
   .nar {{ background:#2e323a; border-radius:6px; padding:5px 7px; }}
   @media (max-width:900px) {{ .grid {{ grid-template-columns:1fr; padding:12px 16px; }} header {{ padding:20px 16px 4px; }} }}
 </style></head><body>
-<header><h1>스톤헨지 돌은 어디서 왔을까? — 12장면 콘티</h1>
-<div class="meta">60초 (+ 썸네일 1.5초) · 1080×1920 · 30fps · 자막 y=1480 · 내레이션 ko-KR-Chirp3-HD-Charon · 세계의 미스터리 · 실사 다큐 (실제 사진 7장면 + 영상 3장면 + AI 사진 2장면) (Seedream 4.0 사진 → WAN 2.2 영상)</div></header>
+<header><h1>사막에서 혼자 움직이는 돌의 정체 — 13장면 콘티</h1>
+<div class="meta">57초 (+ 썸네일 1.5초) · 1080×1920 · 30fps · 자막 y=1480 · 내레이션 ko-KR-Chirp3-HD-Charon · 세계의 미스터리 · 실사 다큐 (실제 사진 8장면 + 영상 3장면 + AI 사진 2장면) (Seedream 4.0 사진 → WAN 2.2 영상)</div></header>
 <div class="grid">{''.join(cards)}</div></body></html>"""
     out = os.path.join(EP, "storyboard.html")
     with open(out, "w") as f:

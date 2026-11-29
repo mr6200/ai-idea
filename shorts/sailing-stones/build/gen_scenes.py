@@ -1,10 +1,10 @@
-"""Overlay parts for the 12 scenes of the Stonehenge Short (1080x1920) plus the scene manifest.
+"""Overlay parts for the 13 scenes of the Death Valley sailing stones Short (1080x1920) plus the scene manifest.
 
-Style (mystery series, episode 11): realistic documentary built on real photos of Stonehenge, a Welsh bluestone,
-the Preseli Hills and the Altar Stone (photos/, CC BY / CC BY-SA, marked 「실제 사진」 with author and licence),
-WAN 2.2 clips for S01 (hook), S06 (hauling a bluestone) and S12 (ending) and Seedream stills for S08 and S10; on
-top sit a soft dark top/bottom shade, a small series label, Black Han Sans headlines and lower-third cards (dark
-glass box + gold bar, Do Hyeon). Subtitles are white Do Hyeon with a dark outline (gen_subtitles.py).
+Style (mystery series, episode 12): realistic documentary built on real photos of Racetrack Playa (photos/, public
+domain / CC BY / CC BY-SA, incl. the 2013 observation photo and figures of Norris et al. 2014, marked 「실제 사진」
+with author and licence), WAN 2.2 clips for S01 (hook), S08 (ice pushing a rock) and S13 (ending) and Seedream
+stills for S05 and S07; on top sit a soft dark top/bottom shade, a small series label, Black Han Sans headlines
+and lower-third cards (dark glass box + gold bar, Do Hyeon). Subtitles are white Do Hyeon with a dark outline.
 
 Each part becomes its own full-frame SVG so the exported PNG layers line up in EffectCraft.
 A manifest records the timing and animation hints.
@@ -119,50 +119,50 @@ def static(name, body):
 
 # scene timing in seconds (a WAN clip is about 5 s)
 S = {
-    "S01": (0.0, 6.75), "S02": (6.75, 9.85), "S03": (9.85, 17.35), "S04": (17.35, 19.95), "S05": (19.95, 25.25),
-    "S06": (25.25, 29.15), "S07": (29.15, 34.75), "S08": (34.75, 41.55), "S09": (41.55, 47.35),
-    "S10": (47.35, 51.25), "S11": (51.25, 54.65), "S12": (54.65, 60.0),
+    "S01": (0.0, 5.25), "S02": (5.25, 8.65), "S03": (8.65, 12.25), "S04": (12.25, 15.65), "S05": (15.65, 22.25),
+    "S06": (22.25, 29.55), "S07": (29.55, 33.75), "S08": (33.75, 37.85), "S09": (37.85, 41.45),
+    "S10": (41.45, 44.95), "S11": (44.95, 48.35), "S12": (48.35, 51.55), "S13": (51.55, 57.0),
 }
 
 OUTLINE = 'stroke="#000" stroke-opacity="0.8" stroke-width="8" paint-order="stroke"'
 
 SCENES = {
     "S01": [video("S01"), static("shade", shade()),
-            ("t1", head("5,000년 전 거대한 돌", 540, 340, 90), {"type": "pop", "at": 0.15, "anchor": [540, 310]}),
-            ("t2", head("스톤헨지", 540, 490, 130, GOLD), {"type": "stamp", "at": 3.3, "anchor": [540, 450]})],
-    "S02": [archive("overview.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 스톤헨지 (DeFacto, CC BY-SA 4.0)"), {"type": "fade", "at": 0.1}),
-            ("q", lower("영국 솔즈베리 평원", "대부분 이 근처 돌이 아니다", y=1150), {"type": "slideL", "at": 0.3})],
-    "S03": [archive("sarsen.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 바깥쪽 사센석 (Diego Delso, CC BY-SA 4.0)"), {"type": "fade", "at": 0.1}),
-            ("w", lower("사센석 (큰 돌)", "하나에 20톤 안팎", y=1150), {"type": "slideL", "at": 0.3}),
-            ("src", pill("2020년 분석 · 약 25km 북쪽 숲에서", 540, 1070, 46, RED, WHITE), {"type": "stamp", "at": 3.2, "anchor": [540, 1070]})],
-    "S04": [archive("bluestone.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 웨일스 블루스톤 (전시, -JvL-, CC BY 2.0)"), {"type": "fade", "at": 0.1}),
-            ("b", lower("블루스톤 (안쪽 작은 돌)", "더 먼 곳에서 왔다", y=1150), {"type": "slideL", "at": 0.3})],
-    "S05": [archive("carn_goedog.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 웨일스 프레셀리 산 칸 고에독 (ceridwen, CC BY-SA 2.0)"), {"type": "fade", "at": 0.1}),
-            ("d", lower("웨일스 프레셀리 산", "200km 넘게 · 채석장 흔적 발견", y=1150), {"type": "slideL", "at": 0.3})],
-    "S06": [video("S06"), static("shade", shade()),
-            ("m", lower("블루스톤 하나 약 3톤 (AI 재현)", "썰매와 통나무로 끌었다는 설명", y=300), {"type": "slideL", "at": 0.2})],
-    "S07": [archive("altar.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 제단석 (The Stones of Stonehenge, CC BY 4.0)"), {"type": "fade", "at": 0.1}),
-            ("t", head("2024년 반전", 540, 470, 96, GOLD), {"type": "pop", "at": 0.3, "anchor": [540, 440]}),
-            ("a", lower("가운데 깔린 제단석", "무게 약 6톤", y=1150), {"type": "slideL", "at": 3.3})],
-    "S08": [photo("S08_d", z=(104, 112)), static("shade", shade()),
-            ("s", lower("제단석의 고향 (AI 재현)", "700km 넘게 떨어진 스코틀랜드 북동쪽", y=300), {"type": "slideL", "at": 0.2}),
-            ("how", pill("배로? 땅으로? 아직 모름", 540, 1080, 50, RED, WHITE), {"type": "stamp", "at": 4.0, "anchor": [540, 1080]})],
-    "S09": [archive("solstice.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 해 뜨는 스톤헨지 (Taro Taylor, CC BY 2.0)"), {"type": "fade", "at": 0.1}),
-            ("q", head("왜 먼 데서?", 540, 470, 96, GOLD), {"type": "pop", "at": 0.2, "anchor": [540, 440]}),
-            ("sun", lower("하짓날 해 뜨는 방향", "그에 맞춰 돌을 세움", y=1150), {"type": "slideL", "at": 2.5})],
-    "S10": [photo("S11_b", z=(104, 112)), static("shade", shade()),
-            ("u", lower("하나의 해석 (AI 재현)", "먼 곳 사람들이 돌을 가져와 하나로", y=300), {"type": "slideL", "at": 0.2})],
-    "S11": [archive("nightfall.jpg", z=(100, 108)), static("shade", shade()),
-            ("tag", real_tag("실제 사진 · 해 진 뒤의 스톤헨지 (R J Higginson, CC BY 3.0)"), {"type": "fade", "at": 0.1}),
-            ("m", lower("아직 풀리지 않은 것", "누가, 어떻게 옮겼을까", y=1150), {"type": "slideL", "at": 0.3})],
-    "S12": [video("S13"), static("shade", shade()),
-            ("t", head("스톤헨지", 540, 340, 110, GOLD), {"type": "pop", "at": 0.15, "anchor": [540, 300]}),
+            ("t1", head("혼자 움직이는 돌", 540, 340, 100), {"type": "pop", "at": 0.15, "anchor": [540, 310]}),
+            ("t2", head("데스밸리", 540, 490, 124, GOLD), {"type": "stamp", "at": 2.9, "anchor": [540, 450]})],
+    "S02": [archive("trail.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 레이스트랙 플라야 (Lgcharlot, CC BY-SA 4.0)"), {"type": "fade", "at": 0.1}),
+            ("t", lower("돌이 지나간 자국", "길이 수백 미터", y=1150), {"type": "slideL", "at": 0.3})],
+    "S03": [archive("bigrock.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 미국 국립공원관리청 (공공 영역)"), {"type": "fade", "at": 0.1}),
+            ("w", lower("큰 돌은 300kg 넘게", "움직이는 걸 본 사람은 없음", y=1150), {"type": "slideL", "at": 0.3})],
+    "S04": [archive("curves.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 휘어진 자국 (John Fowler, CC BY 2.0)"), {"type": "fade", "at": 0.1}),
+            ("c", lower("자국의 모양", "휘어지고 · 꺾이고 · 나란히", y=1150), {"type": "slideL", "at": 0.3})],
+    "S05": [photo("S05_a", z=(104, 112)), static("shade", shade()),
+            ("q", lower("60년 넘게 나온 주장 (AI 재현)", "바람 · 진흙 · 자기장 · 외계인?", y=300), {"type": "slideL", "at": 0.2})],
+    "S06": [archive("moment.jpg", z=(100, 110)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 2013년 12월 20일 (Norris 외, CC BY)"), {"type": "fade", "at": 0.1}),
+            ("gps", lower("2011년 · 돌에 GPS + 카메라", "2013년 12월, 움직이는 순간 포착", y=1150), {"type": "slideL", "at": 0.3})],
+    "S07": [photo("S11_b", z=(104, 112)), static("shade", shade()),
+            ("t", head("비밀은 얇은 얼음", 540, 470, 96, GOLD), {"type": "pop", "at": 0.2, "anchor": [540, 440]}),
+            ("w", lower("겨울비로 생긴 얕은 물 (AI 재현)", "밤새 얇게 얼어붙음", y=1150), {"type": "slideL", "at": 1.6})],
+    "S08": [video("S08"), static("shade", shade()),
+            ("p", lower("낮에 깨진 얼음판 (AI 재현)", "약한 바람 → 얼음판 → 돌을 밂", y=300), {"type": "slideL", "at": 0.2})],
+    "S09": [archive("iceRock.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 얼음 위 돌과 자국 (Norris 외, CC BY 4.0)"), {"type": "fade", "at": 0.1}),
+            ("s", lower("1분에 2~5m", "200m 넘게 간 돌도 (최대 224m)", y=1150), {"type": "slideL", "at": 0.3})],
+    "S10": [archive("icePanels.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 얼음판과 돌 (Norris 외, CC BY 4.0)"), {"type": "fade", "at": 0.1}),
+            ("i", lower("얼음 두께 3~6mm", "바람은 초속 3~5m (산들바람)", y=1150), {"type": "slideL", "at": 0.3})],
+    "S11": [archive("sunrise.jpg", z=(100, 108)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 해 뜨는 레이스트랙 (Jason Hickey, CC BY 3.0)"), {"type": "fade", "at": 0.1}),
+            ("r", lower("이런 날씨는 흔치 않음", "수십 년 동안 아무도 못 봄", y=1150), {"type": "slideL", "at": 0.3})],
+    "S12": [archive("trail.jpg", z=(112, 122), pan=(0, 60)), static("shade", shade()),
+            ("tag", real_tag("실제 사진 · 레이스트랙 플라야 (Lgcharlot, CC BY-SA 4.0)"), {"type": "fade", "at": 0.1}),
+            ("ans", pill("범인은 얼음과 바람", 540, 1080, 56, RED, WHITE), {"type": "stamp", "at": 0.8, "anchor": [540, 1080]})],
+    "S13": [video("S13"), static("shade", shade()),
+            ("t", head("데스밸리의 움직이는 돌", 540, 340, 84, GOLD), {"type": "pop", "at": 0.15, "anchor": [540, 300]}),
             ("sub", pill("구독하고 다음 미스터리 보기", 540, 490, 50, RED, WHITE), {"type": "pop", "at": 0.4, "anchor": [540, 490]})],
 }
 
