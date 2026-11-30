@@ -1,0 +1,626 @@
+{
+ "duration": 56,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "scenes": [
+  {
+   "id": "S01",
+   "start": 0.0,
+   "end": 6.15,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S01"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "t1",
+     "anim": {
+      "type": "pop",
+      "at": 0.15,
+      "anchor": [
+       540,
+       310
+      ]
+     }
+    },
+    {
+     "name": "t2",
+     "anim": {
+      "type": "stamp",
+      "at": 2.8,
+      "anchor": [
+       540,
+       450
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "start": 6.15,
+   "end": 9.55,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/mound.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "m",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "start": 9.55,
+   "end": 12.95,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "S03_a",
+      "z": [
+       104,
+       112
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "w",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "start": 12.95,
+   "end": 17.75,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/pit1.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 5.0
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "f",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "start": 17.75,
+   "end": 21.55,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/faces.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 4.0
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "n",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "start": 21.55,
+   "end": 24.95,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "S06_a",
+      "z": [
+       104,
+       112
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 3.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "p",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "start": 24.95,
+   "end": 30.35,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/map.jpg",
+      "z": [
+       100,
+       106
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 5.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "d",
+     "anim": {
+      "type": "slideL",
+      "at": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "start": 30.35,
+   "end": 34.65,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S08"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "h",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "start": 34.65,
+   "end": 37.15,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "S09_a",
+      "z": [
+       104,
+       112
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 2.7
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "c",
+     "anim": {
+      "type": "slideL",
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 37.15,
+   "end": 41.65,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/mound_north.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 4.7
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "q",
+     "anim": {
+      "type": "pop",
+      "at": 0.2,
+      "anchor": [
+       540,
+       440
+      ]
+     }
+    },
+    {
+     "name": "hg",
+     "anim": {
+      "type": "slideL",
+      "at": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 41.65,
+   "end": 47.05,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/pit_v.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 5.6
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "no",
+     "anim": {
+      "type": "slideL",
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 47.05,
+   "end": 50.85,
+   "parts": [
+    {
+     "name": "still",
+     "anim": {
+      "type": "kenburns",
+      "src": "photos/closeup.jpg",
+      "z": [
+       100,
+       108
+      ],
+      "pan": [
+       0,
+       0
+      ],
+      "dur": 4.0
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "tag",
+     "anim": {
+      "type": "fade",
+      "at": 0.1
+     }
+    },
+    {
+     "name": "e",
+     "anim": {
+      "type": "stamp",
+      "at": 1.6,
+      "anchor": [
+       540,
+       1180
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 50.85,
+   "end": 56.0,
+   "parts": [
+    {
+     "name": "video",
+     "anim": {
+      "type": "video",
+      "clips": [
+       "S13"
+      ]
+     }
+    },
+    {
+     "name": "shade",
+     "anim": {
+      "type": "none"
+     }
+    },
+    {
+     "name": "t",
+     "anim": {
+      "type": "pop",
+      "at": 0.15,
+      "anchor": [
+       540,
+       300
+      ]
+     }
+    },
+    {
+     "name": "sub",
+     "anim": {
+      "type": "pop",
+      "at": 0.4,
+      "anchor": [
+       540,
+       490
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.1,
+   "end": 2.7,
+   "text": "2,200년 동안 아무도\n열지 못한 무덤이 있어요"
+  },
+  {
+   "start": 2.8,
+   "end": 6.0,
+   "text": "중국 최초의 황제,\n진시황의 무덤이에요"
+  },
+  {
+   "start": 6.3,
+   "end": 9.4,
+   "text": "무덤은 나무로 덮인\n거대한 흙 언덕 아래 잠들어 있죠"
+  },
+  {
+   "start": 9.7,
+   "end": 12.8,
+   "text": "기록에 따르면 70만 명이\n수십 년 동안 지었다고 해요"
+  },
+  {
+   "start": 13.1,
+   "end": 17.6,
+   "text": "1974년, 우물을 파던 농부들이\n땅속에서 흙으로 빚은 병사를 찾았어요"
+  },
+  {
+   "start": 17.9,
+   "end": 21.4,
+   "text": "바로 병마용이에요.\n약 8,000명, 얼굴이 모두 달라요"
+  },
+  {
+   "start": 21.7,
+   "end": 24.8,
+   "text": "원래는 색칠돼 있었지만,\n공기에 닿자 몇 분 만에 벗겨졌죠"
+  },
+  {
+   "start": 25.1,
+   "end": 30.2,
+   "text": "그런데 이건 무덤을 지키는 군대일 뿐,\n진짜 무덤은 1.5km 떨어진 언덕 아래예요"
+  },
+  {
+   "start": 30.5,
+   "end": 34.5,
+   "text": "역사가 사마천은 무덤 안에\n수은으로 강과 바다를 만들었다고\n적었어요"
+  },
+  {
+   "start": 34.8,
+   "end": 37.0,
+   "text": "도굴꾼을 쏘는\n자동 활까지 있다고 했죠"
+  },
+  {
+   "start": 37.3,
+   "end": 41.5,
+   "text": "전설일까요? 언덕 흙을 조사해 보니\n수은이 주변보다 훨씬 많이 나왔어요"
+  },
+  {
+   "start": 41.8,
+   "end": 44.2,
+   "text": "그래서 중국은\n아직 무덤을 열지 않아요"
+  },
+  {
+   "start": 44.3,
+   "end": 46.9,
+   "text": "유물이 망가질 수 있고,\n수은도 위험하거든요"
+  },
+  {
+   "start": 47.2,
+   "end": 50.7,
+   "text": "2,200년 동안 잠든 황제,\n언젠가 그 문이 열릴까요?"
+  },
+  {
+   "start": 51.0,
+   "end": 53.6,
+   "text": "더 많은 미스터리가 궁금하다면\n구독해 주세요"
+  }
+ ]
+}
