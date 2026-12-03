@@ -23,7 +23,7 @@
 ## 설치한 도구 (사용자 요청, 2026-12-03)
 - **Whisper large-v3-turbo** (`faster-whisper`): TTS 검사(`tts_check.py`)의 기본 모델. small보다 정확해서 small + medium 두 번 확인하던 것을 한 번으로 줄인다 (`WHISPER_MODEL` 환경 변수로 바꿀 수 있음). 틀은 `shorts/machu-picchu/build/tts_check.py`.
 - **HyperFrames** (`hyperframes` CLI 0.10.10, HeyGen, HTML → 영상): Claude Code 스킬 `hyperframes` · `hyperframes-cli` · `hyperframes-registry` · `media-use` 등이 `.claude/skills/`에 들어 있다.
-- **earshot** (`Leonxlnx/earshot`, 효과음): `earshot make "말로 설명" -o 파일`로 효과음을 만든다 (오디오 파일 없이 코드로 생성, 공공 영역 녹음에서 배운 소리, 자유 이용). 스킬 `earshot` · `real-sound`. 쇼츠 효과음(휙 · 쿵 · 클릭 등)은 이제 earshot으로 만든다.
+- **earshot** (`Leonxlnx/earshot`, 효과음): `earshot make "말로 설명" -o 파일`로 효과음을 만든다 (오디오 파일 없이 코드로 생성, 공공 영역 녹음에서 배운 소리, 자유 이용). 스킬 `earshot` · `real-sound`. 쇼츠 효과음(휙 · 쿵 · 클릭 등)은 이제 earshot으로 만든다. **듣기 기능**도 설치함 (사용자 요청, 2026-12-03, `earshot[listen,measure]` + CPU torch, 듣기 모델 CLAP · AST 약 2.2GB): `earshot describe 파일`(어떤 소리인지 말로), `match` · `rank`(설명에 맞는지 · 후보 순위), `timeline`(영상 사운드트랙을 초 단위로), `critique` 등으로 직접 못 듣는 효과음 · 믹스를 확인한다.
 - 세 도구는 환경 설치 스크립트(환경 「기본」)에 넣어 새 작업 환경에서도 자동 설치된다. 스킬은 저장소의 `.claude/skills/`와 `skills-lock.json`에 커밋되어 있다 (`npx skills install`로 복원).
 
 ## RunPod 사용 보고
