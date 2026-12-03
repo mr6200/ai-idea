@@ -66,7 +66,8 @@ def windows(cues, duration):
 
 def main():
     from faster_whisper import WhisperModel
-    model = WhisperModel("small", device="cpu", compute_type="int8")
+    # large-v3-turbo (user request 2026-12-03): more accurate than small, so one pass replaces the small + medium re-check
+    model = WhisperModel(os.environ.get("WHISPER_MODEL", "large-v3-turbo"), device="cpu", compute_type="int8")
     with open(os.path.join(ROOT, "manifest.json")) as f:
         m = json.load(f)
     cues = m["cues"]

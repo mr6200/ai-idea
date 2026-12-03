@@ -20,6 +20,12 @@
 - 8편부터 조회수 회복을 위해 흥미로운 질문형 주제, 9편부터는 금융이 아닌 주제도 다룬다. 영상 길이는 1분 30초(90초)를 계속 쓴다.
 - 6편·7편은 시청 지속률 비교를 위해 1분 30초(90초)로 만든다. TTS 속도는 1.2배 그대로, 장면을 12개 안팎으로 줄여 내용을 덜어낸다. 5편(2분)과 비교한 뒤 규격을 정한다. 자세한 내용은 `shorts/WORKFLOW.md`의 「1분 30초 시험」.
 
+## 설치한 도구 (사용자 요청, 2026-12-03)
+- **Whisper large-v3-turbo** (`faster-whisper`): TTS 검사(`tts_check.py`)의 기본 모델. small보다 정확해서 small + medium 두 번 확인하던 것을 한 번으로 줄인다 (`WHISPER_MODEL` 환경 변수로 바꿀 수 있음). 틀은 `shorts/machu-picchu/build/tts_check.py`.
+- **HyperFrames** (`hyperframes` CLI 0.10.10, HeyGen, HTML → 영상): Claude Code 스킬 `hyperframes` · `hyperframes-cli` · `hyperframes-registry` · `media-use` 등이 `.claude/skills/`에 들어 있다.
+- **earshot** (`Leonxlnx/earshot`, 효과음): `earshot make "말로 설명" -o 파일`로 효과음을 만든다 (오디오 파일 없이 코드로 생성, 공공 영역 녹음에서 배운 소리, 자유 이용). 스킬 `earshot` · `real-sound`. 쇼츠 효과음(휙 · 쿵 · 클릭 등)은 이제 earshot으로 만든다.
+- 세 도구는 환경 설치 스크립트(환경 「기본」)에 넣어 새 작업 환경에서도 자동 설치된다. 스킬은 저장소의 `.claude/skills/`와 `skills-lock.json`에 커밋되어 있다 (`npx skills install`로 복원).
+
 ## RunPod 사용 보고
 - RunPod을 쓴 편은 완성 보고에 **그 편에서 쓴 금액과 남은 잔액**을 꼭 적는다 (사용자 요청, 2026-10-29). 잔액은 GraphQL `myself { clientBalance }`, 사용액은 REST `GET /v1/billing/endpoints`·`/v1/billing/pods`(bucketSize=day)로 조회한다.
 - 쓰고 나면 엔드포인트·템플릿을 지우고, 남은 엔드포인트·파드가 없는지 확인해 함께 보고한다.
