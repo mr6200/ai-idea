@@ -1,0 +1,37 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#why-cam, #why-x, #why-brain, #why-s, #why-e1, #why-e2 { opacity: 0; } #why-q { opacity: 0; }</style>
+<div id="root" data-composition-id="why" data-width="1080" data-height="1920">
+<div id="why-q" class="q" style="top:380px; ">왜 속을까?</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="why-cam" transform="translate(540 700)"><rect x="-190" y="-110" width="380" height="250" rx="34" fill="none" stroke="#FFFFFF" stroke-width="14"/><rect x="-80" y="-150" width="160" height="50" rx="12" fill="#FFFFFF"/><circle cx="0" cy="15" r="78" fill="none" stroke="#FFFFFF" stroke-width="14"/><circle cx="0" cy="15" r="30" fill="#FFFFFF"/></g><g id="why-x"><line x1="320" y1="520" x2="760" y2="900" stroke="#FF5D8F" stroke-width="22" stroke-linecap="round"/><line x1="760" y1="520" x2="320" y2="900" stroke="#FF5D8F" stroke-width="22" stroke-linecap="round"/></g><g id="why-brain"><circle cx="540" cy="760" r="170" fill="#FF5D8F" fill-opacity="0.18" stroke="#FF5D8F" stroke-width="10"/><text x="540" y="815" font-family="Black Han Sans" font-size="150" fill="#FFFFFF" text-anchor="middle">뇌</text></g></svg><div id="why-c1" style="position:absolute; left:140px; top:520px; padding:12px 34px; border-radius:40px; background:#FFD23F; color:#111; font-family:'Black Han Sans'; font-size:58px; opacity:0;">크기</div><div id="why-c2" style="position:absolute; left:700px; top:560px; padding:12px 34px; border-radius:40px; background:#3DE0FF; color:#111; font-family:'Black Han Sans'; font-size:58px; opacity:0;">거리</div><div id="why-c3" style="position:absolute; left:430px; top:990px; padding:12px 34px; border-radius:40px; background:#FF8A3D; color:#111; font-family:'Black Han Sans'; font-size:58px; opacity:0;">밝기</div><div id="why-s" class="stamp" style="top:1150px; background:#FF5D8F;">짐작해서 완성!</div><div id="why-e1" class="note" style="top:1000px; ">멀리 있는 것 → 크게</div><div id="why-e2" class="note" style="top:1110px; ">그늘 속 → 밝게</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#why-q", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4}, 0.1);
+tl.fromTo("#why-cam", {opacity: 0}, {opacity: 1, duration: 0.3}, 1.1);
+tl.fromTo("#why-x", {opacity: 0, scale: 1.4, transformOrigin: "540px 710px"}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)"}, 1.7);
+tl.to("#why-cam, #why-x", {opacity: 0, duration: 0.3}, 2.7);
+tl.fromTo("#why-brain", {opacity: 0, scale: 0.6, transformOrigin: "540px 760px"}, {opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.8)"}, 2.9);
+tl.fromTo("#why-c1", {opacity: 0, scale: 1.5}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.10);
+tl.fromTo("#why-c2", {opacity: 0, scale: 1.5}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.65);
+tl.fromTo("#why-c3", {opacity: 0, scale: 1.5}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 5.40);
+tl.fromTo("#why-s", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 6.10);
+tl.to("#why-c3, #why-s", {opacity: 0, duration: 0.3}, 6.9);
+tl.fromTo("#why-e1", {opacity: 0, xPercent: -50, y: 30}, {opacity: 1, xPercent: -50, y: 0, duration: 0.35}, 7.2);
+tl.fromTo("#why-e2", {opacity: 0, xPercent: -50, y: 30}, {opacity: 1, xPercent: -50, y: 0, duration: 0.35}, 8.4);
+window.__timelines["why"] = tl;
+</script>
+</template>

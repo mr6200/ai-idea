@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#ct-s { opacity: 0; }</style>
+<div id="root" data-composition-id="ct" data-width="1080" data-height="1920">
+<div id="ct-tag" class="tag" style="top:0px; top:300px">착시 ③ 밝기</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><rect x="190" y="440" width="700" height="360" rx="24" fill="#F3F3F3"/><rect x="190" y="860" width="700" height="360" rx="24" fill="#161616"/><rect x="450" y="530" width="180" height="180" fill="#7F7F7F"/><rect x="450" y="950" width="180" height="180" fill="#7F7F7F"/><rect id="ct-bar" x="495" y="710" width="90" height="0" fill="#7F7F7F"/></svg><div id="ct-s" class="stamp" style="top:360px; background:#FF5D8F;">같은 색!</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#ct-bar", {attr: {height: 0}}, {attr: {height: 240}, duration: 0.7, ease: "power2.inOut"}, 4.6);
+tl.to("#ct-tag", {opacity: 0, duration: 0.15}, 5.449999999999999);
+tl.fromTo("#ct-s", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 5.60);
+window.__timelines["ct"] = tl;
+</script>
+</template>

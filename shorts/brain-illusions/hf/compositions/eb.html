@@ -1,0 +1,29 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#eb-s, #eb-rings { opacity: 0; }</style>
+<div id="root" data-composition-id="eb" data-width="1080" data-height="1920">
+<div id="eb-tag" class="tag" style="top:0px; top:300px">착시 ② 크기</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="eb-big"><circle cx="691.6" cy="737.5" r="78" fill="#9AA3C7"/><circle cx="540.0" cy="825.0" r="78" fill="#9AA3C7"/><circle cx="388.4" cy="737.5" r="78" fill="#9AA3C7"/><circle cx="388.4" cy="562.5" r="78" fill="#9AA3C7"/><circle cx="540.0" cy="475.0" r="78" fill="#9AA3C7"/><circle cx="691.6" cy="562.5" r="78" fill="#9AA3C7"/></g><g id="eb-small"><circle cx="632.0" cy="1080.0" r="24" fill="#9AA3C7"/><circle cx="605.1" cy="1145.1" r="24" fill="#9AA3C7"/><circle cx="540.0" cy="1172.0" r="24" fill="#9AA3C7"/><circle cx="474.9" cy="1145.1" r="24" fill="#9AA3C7"/><circle cx="448.0" cy="1080.0" r="24" fill="#9AA3C7"/><circle cx="474.9" cy="1014.9" r="24" fill="#9AA3C7"/><circle cx="540.0" cy="988.0" r="24" fill="#9AA3C7"/><circle cx="605.1" cy="1014.9" r="24" fill="#9AA3C7"/></g><circle cx="540" cy="650" r="56" fill="#FF8A3D"/><circle cx="540" cy="1080" r="56" fill="#FF8A3D"/><g id="eb-rings"><circle id="eb-r1" cx="540" cy="650" r="68" fill="none" stroke="#3DE0FF" stroke-width="5" stroke-dasharray="12 10"/><circle id="eb-r2" cx="540" cy="1080" r="68" fill="none" stroke="#3DE0FF" stroke-width="5" stroke-dasharray="12 10"/></g></svg><div id="eb-s" class="stamp" style="top:380px; background:#FF5D8F;">같은 크기!</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#eb-big, #eb-small", {opacity: 1}, {opacity: 0, duration: 0.6, ease: "power1.inOut"}, 5.0);
+tl.fromTo("#eb-rings", {opacity: 0}, {opacity: 1, duration: 0.3}, 5.6);
+tl.to("#eb-tag", {opacity: 0, duration: 0.15}, 5.85);
+tl.fromTo("#eb-s", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 6.00);
+window.__timelines["eb"] = tl;
+</script>
+</template>

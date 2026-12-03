@@ -1,0 +1,29 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#pz-s { opacity: 0; }</style>
+<div id="root" data-composition-id="pz" data-width="1080" data-height="1920">
+<div id="pz-tag" class="tag" style="top:0px; top:300px">착시 ④ 원근</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><line x1="270" y1="1219" x2="810" y2="1219" stroke="#6E7491" stroke-width="12"/><line x1="294" y1="1141" x2="786" y2="1141" stroke="#6E7491" stroke-width="11"/><line x1="322" y1="1047" x2="758" y2="1047" stroke="#6E7491" stroke-width="10"/><line x1="351" y1="954" x2="729" y2="954" stroke="#6E7491" stroke-width="9"/><line x1="380" y1="860" x2="700" y2="860" stroke="#6E7491" stroke-width="8"/><line x1="406" y1="774" x2="674" y2="774" stroke="#6E7491" stroke-width="7"/><line x1="430" y1="696" x2="650" y2="696" stroke="#6E7491" stroke-width="6"/><line x1="452" y1="626" x2="628" y2="626" stroke="#6E7491" stroke-width="6"/><line x1="471" y1="564" x2="609" y2="564" stroke="#6E7491" stroke-width="5"/><line x1="300" y1="1250" x2="500" y2="470" stroke="#C9CDE0" stroke-width="10"/><line x1="780" y1="1250" x2="580" y2="470" stroke="#C9CDE0" stroke-width="10"/><rect x="420" y="628" width="240" height="24" rx="6" fill="#FFD23F"/><rect x="420" y="1098" width="240" height="24" rx="6" fill="#FFD23F"/><line id="pz-g1" x1="420" y1="580" x2="420" y2="580" stroke="#3DE0FF" stroke-width="6" stroke-dasharray="18 14"/><line id="pz-g2" x1="660" y1="580" x2="660" y2="580" stroke="#3DE0FF" stroke-width="6" stroke-dasharray="18 14"/></svg><div id="pz-s" class="stamp" style="top:380px; background:#FF5D8F;">같은 길이!</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#pz-g1", {attr: {y2: 580}}, {attr: {y2: 1170}, duration: 0.6, ease: "power2.inOut"}, 1.2);
+tl.fromTo("#pz-g2", {attr: {y2: 580}}, {attr: {y2: 1170}, duration: 0.6, ease: "power2.inOut"}, 1.35);
+tl.to("#pz-tag", {opacity: 0, duration: 0.15}, 1.85);
+tl.fromTo("#pz-s", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 2.00);
+window.__timelines["pz"] = tl;
+</script>
+</template>

@@ -1,0 +1,29 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#ml-s, #ml-n { opacity: 0; }</style>
+<div id="root" data-composition-id="ml" data-width="1080" data-height="1920">
+<div id="ml-tag" class="tag" style="top:0px; top:300px">착시 ① 길이</div><div id="ml-q" class="q" style="top:380px; ">어느 선이 더 길까?</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="ml-a"><path d="M240,760 L840,760 M306,713 L240,760 L306,807 M774,713 L840,760 L774,807" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" fill="none"/></g><g id="ml-b"><path d="M240,1040 L840,1040 M174,993 L240,1040 L174,1087 M906,993 L840,1040 L906,1087" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" fill="none"/></g><line id="ml-g1" x1="240" y1="650" x2="240" y2="650" stroke="#3DE0FF" stroke-width="6" stroke-dasharray="18 14"/><line id="ml-g2" x1="840" y1="650" x2="840" y2="650" stroke="#3DE0FF" stroke-width="6" stroke-dasharray="18 14"/></svg><div id="ml-s" class="stamp" style="top:1105px; background:#FF5D8F;">똑같은 길이!</div><div id="ml-n" class="note" style="top:1215px; ">1889년 · 뮐러-라이어 착시</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#ml-g1", {attr: {y2: 650}}, {attr: {y2: 1150}, duration: 0.6, ease: "power2.inOut"}, 5.9);
+tl.fromTo("#ml-g2", {attr: {y2: 650}}, {attr: {y2: 1150}, duration: 0.6, ease: "power2.inOut"}, 6.05);
+tl.fromTo("#ml-s", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 7.10);
+tl.fromTo("#ml-n", {opacity: 0, xPercent: -50, y: 30}, {opacity: 1, xPercent: -50, y: 0, duration: 0.4}, 8.0);
+window.__timelines["ml"] = tl;
+</script>
+</template>

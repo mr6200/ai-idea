@@ -1,0 +1,35 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; }
+.cap { position: absolute; left: 0; right: 0; top: 1340px; display: flex; justify-content: center; }
+.cap span { display: inline-block; padding: 18px 40px; border-radius: 16px; background: rgba(0,0,0,0.34);
+  font-family: 'Do Hyeon'; font-size: 54px; line-height: 1.3; color: #fff; text-align: center;
+  -webkit-text-stroke: 7px rgba(0,0,0,0.7); paint-order: stroke fill; }
+</style>
+<div id="root" data-composition-id="caps" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+<div id="cap00" class="clip cap" data-start="0.3" data-duration="2.1" data-track-index="0"><span>이 두 선, 어느 쪽이 더 길어 보이나요?</span></div>
+<div id="cap01" class="clip cap" data-start="3.3" data-duration="1.8" data-track-index="0"><span>대부분 아래쪽이라고 답해요</span></div>
+<div id="cap02" class="clip cap" data-start="5.2" data-duration="2.5" data-track-index="0"><span>그런데 자를 대 보면,<br>두 선은 길이가 똑같아요</span></div>
+<div id="cap03" class="clip cap" data-start="7.9" data-duration="3.3" data-track-index="0"><span>1889년 독일의 뮐러-라이어가<br>처음 발표한 착시예요</span></div>
+<div id="cap04" class="clip cap" data-start="12.2" data-duration="3.0" data-track-index="0"><span>이번엔 가운데 주황색 원,<br>아래쪽이 더 커 보이죠?</span></div>
+<div id="cap05" class="clip cap" data-start="16.1" data-duration="2.5" data-track-index="0"><span>주변 원을 치우면,<br>역시 같은 크기예요</span></div>
+<div id="cap06" class="clip cap" data-start="19.4" data-duration="3.0" data-track-index="0"><span>이 두 회색 칸은 어때요?<br>위쪽이 더 진해 보이지만</span></div>
+<div id="cap07" class="clip cap" data-start="23.2" data-duration="2.1" data-track-index="0"><span>둘을 이어 보면<br>완전히 같은 색이에요</span></div>
+<div id="cap08" class="clip cap" data-start="26.4" data-duration="2.2" data-track-index="0"><span>철길 위 두 막대도<br>사실 길이가 같아요</span></div>
+<div id="cap09" class="clip cap" data-start="29.6" data-duration="2.4" data-track-index="0"><span>왜 이렇게 속을까요?<br>눈은 사진기가 아니에요</span></div>
+<div id="cap10" class="clip cap" data-start="32.1" data-duration="4.1" data-track-index="0"><span>뇌는 주변을 보고 크기와 거리,<br>밝기를 짐작해 그림을 완성해요</span></div>
+<div id="cap11" class="clip cap" data-start="36.4" data-duration="2.6" data-track-index="0"><span>멀리 있는 건 크게,<br>그늘 속은 밝게 고쳐 보는 거죠</span></div>
+<div id="cap12" class="clip cap" data-start="39.6" data-duration="3.3" data-track-index="0"><span>놀랍게도 새와 물고기도<br>이런 착시에 속는다는 연구가 있어요</span></div>
+<div id="cap13" class="clip cap" data-start="43.6" data-duration="3.0" data-track-index="0"><span>착시는 뇌의 고장이 아니라,<br>세상을 빨리 읽는 지름길이에요</span></div>
+<div id="cap14" class="clip cap" data-start="47.4" data-duration="2.8" data-track-index="0"><span>더 많은 뇌의 비밀이 궁금하다면<br>구독해 주세요</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines["caps"] = tl;
+</script>
+</template>
