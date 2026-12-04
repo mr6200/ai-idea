@@ -2,7 +2,7 @@
 
 - **주제:** 퇴근길 지하철에서 더 이상 오지 않는 엄마의 전화를 기다리는 마음 (돌아가신 부모님을 그리워하는 노래)
 - **주인공:** 30대 남성 직장인
-- **상태:** 노래 완성, 장면 이미지 36장 확정, 영상 36개 완성, 노래와 합친 전체 MV(240초, 864×480) 완성 → 확인 대기
+- **상태:** 노래 완성, 장면 이미지 36장 확정, 영상 36개 완성, 노래와 합친 전체 MV(240초, 864×480) 완성, 가사 자막 추가 → 확인 대기
 
 ## 확정된 기준 이미지 (나노바나나, 2026-12-04)
 
@@ -191,3 +191,9 @@ Korean acoustic ballad, soft male vocal, fingerpicked acoustic guitar, gentle pi
 | 34 | `image_sddshgdb` | 엄마 + 아빠 + 시골집 외관 | 확정 | `video_xwbjjcef` |
 | 35 | `image_mcwmta6v` | 아들 + 원룸 | 확정 | `video_fdaxpw2w` |
 | 36 | `image_snd2bmn2` | 시골집 외관 | 확정 | `video_u3utbftf` |
+
+## 가사 자막
+
+- 파일: `docs/subtitles/song01_lyrics.srt` (유튜브 등에 따로 올리는 용), `docs/subtitles/song01_lyrics.ass` (영상에 입히는 용, 글꼴 Noto Sans CJK KR 굵게, 흰 글자 + 검은 테두리, 0.25초 페이드)
+- 시간은 노래를 음성 인식(faster-whisper)으로 분석해 줄마다 맞췄습니다. 자막은 노래 시작 0.2초 전에 나타나고 0.8초 더 남아 있습니다.
+- 영상에 입힌 파일: `final_mv_subs.mp4` (자막 없는 `final_mv.mp4`도 따로 있음)
