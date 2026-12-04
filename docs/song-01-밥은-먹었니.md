@@ -167,3 +167,15 @@ Korean acoustic ballad, soft male vocal, fingerpicked acoustic guitar, gentle pi
 | 10 | `image_cgcwszdn` | 아들 + 지하철 | 확인 대기 |
 | 11 | `image_cqjv3hwa` | 엄마 + 거실 | 확인 대기 |
 | 12 | `image_367maxtg` | 아들 + 지하철 | 확인 대기 |
+| 13 | `image_6854xz7m` | 승강장 | 확인 대기 |
+| 14 | `image_6jtwpvtc` | 아들 + 지하철 | 확인 대기 |
+| 15 | `image_am6z2v79` | 아들 + 지하철 | 확인 대기 |
+| 16 | `image_7njnbq8h` | 엄마 + 시골집 외관 | 확인 대기 |
+| 17 | `image_sz4nary2` | 엄마 + 아빠 + 거실 | 확인 대기 |
+| 18 | `image_e4mmpqa6` | 아빠 + 거실 | 확인 대기 |
+| 19 | `image_nqt6xy2y` | 아빠 + 시골집 외관 | 확인 대기 |
+| 20 | `image_dfdrfkj3` | 아들 + 지하철 | 확인 대기 |
+| 21 | `image_xha37h5s` | 아들 + 엄마 + 아빠 + 거실 | 확인 대기 |
+| 22 | `image_v8b6p598` | 엄마 + 아들 + 거실 | 확인 대기 |
+| 23 | `image_rx2xgcdk` | 지하철 | 확인 대기 |
+| 24 | `image_4r96s27u` | 아들 + 지하철 | 확인 대기 |
