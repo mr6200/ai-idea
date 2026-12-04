@@ -171,7 +171,7 @@ Korean acoustic ballad, soft male vocal, fingerpicked acoustic guitar, gentle pi
 | 14 | `image_6jtwpvtc` | 아들 + 지하철 | 확인 대기 |
 | 15 | `image_am6z2v79` | 아들 + 지하철 | 확인 대기 |
 | 16 | `image_7njnbq8h` | 엄마 + 시골집 외관 | 확인 대기 |
-| 17 | `image_sz4nary2` | 엄마 + 아빠 + 거실 | 확인 대기 |
+| 17 | `image_wyden4vu` | 엄마 + 아빠 + 거실 | 확인 대기 (장화 → 양말로 수정) |
 | 18 | `image_e4mmpqa6` | 아빠 + 거실 | 확인 대기 |
 | 19 | `image_nqt6xy2y` | 아빠 + 시골집 외관 | 확인 대기 |
 | 20 | `image_dfdrfkj3` | 아들 + 지하철 | 확인 대기 |
