@@ -194,6 +194,6 @@ Korean acoustic ballad, soft male vocal, fingerpicked acoustic guitar, gentle pi
 
 ## 가사 자막
 
-- 파일: `docs/subtitles/song01_lyrics.srt` (유튜브 등에 따로 올리는 용), `docs/subtitles/song01_lyrics.ass` (영상에 입히는 용, 글꼴 Noto Sans CJK KR 굵게, 흰 글자 + 검은 테두리, 0.25초 페이드)
+- 파일: `docs/subtitles/song01_lyrics.srt` (유튜브 등에 따로 올리는 용), `docs/subtitles/song01_lyrics.ass` (영상에 입히는 용, 글꼴 Noto Sans CJK KR 굵게 42pt(480p 기준), 흰 글자 + 검은 테두리, 0.25초 페이드)
 - 시간은 노래를 음성 인식(faster-whisper)으로 분석해 줄마다 맞췄습니다. 자막은 노래 시작 0.2초 전에 나타나고 0.8초 더 남아 있습니다.
 - 영상에 입힌 파일: `final_mv_subs.mp4` (자막 없는 `final_mv.mp4`도 따로 있음)
