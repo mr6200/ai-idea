@@ -2,7 +2,7 @@
 
 - **주제:** 퇴근길 지하철에서 더 이상 오지 않는 엄마의 전화를 기다리는 마음 (돌아가신 부모님을 그리워하는 노래)
 - **주인공:** 30대 남성 직장인
-- **상태:** 노래 완성, 장면 이미지 36장 생성 완료 → 확인 대기
+- **상태:** 노래 완성, 장면 이미지 36장 확정, 영상 36개 완성, 노래와 합친 전체 MV(240초, 864×480) 완성 → 확인 대기
 
 ## 확정된 기준 이미지 (나노바나나, 2026-12-04)
 
@@ -151,43 +151,43 @@ Korean acoustic ballad, soft male vocal, fingerpicked acoustic guitar, gentle pi
 | 35 | 3:38–3:46 | 밥은 먹었니... | 작은 원룸에 돌아와 불을 켜고 혼자 밥상 앞에 앉음 | 아들 | 현재 |
 | 36 | 3:46–4:00 | (연주) | 시골집 먼 풍경, 불 켜진 창 하나, 천천히 어두워짐 | – | 회상 |
 
-## 장면 이미지 (i2i.im, 참조 사용)
+## 장면 이미지 (i2i.im, 참조 사용) + 영상 (i2v, 480P)
 
-| # | asset ID | 참조 | 상태 |
-|---|---|---|---|
-| 01 | `image_kas5wp2b` | 없음 (krea2) | 확인 대기 |
-| 02 | `image_6vfdj9r9` | 아들 + 지하철 | 확인 대기 |
-| 03 | `image_dfr3eakp` | 아들 + 지하철 | 확인 대기 |
-| 04 | `image_uash7cqj` | 아들 + 지하철 | 확인 대기 |
-| 05 | `image_8r6qzpjv` | 아들 + 지하철 | 확인 대기 |
-| 06 | `image_jxku6vj4` | 아들 + 지하철 | 확인 대기 |
-| 07 | `image_48tbzf8y` | 엄마 + 거실 | 확인 대기 |
-| 08 | `image_2bqthncz` | 엄마 + 거실 | 확인 대기 |
-| 09 | `image_jj25whds` | 아들 + 사무실 | 확인 대기 |
-| 10 | `image_cgcwszdn` | 아들 + 지하철 | 확인 대기 |
-| 11 | `image_cqjv3hwa` | 엄마 + 거실 | 확인 대기 |
-| 12 | `image_367maxtg` | 아들 + 지하철 | 확인 대기 |
-| 13 | `image_6854xz7m` | 승강장 | 확인 대기 |
-| 14 | `image_6jtwpvtc` | 아들 + 지하철 | 확인 대기 |
-| 15 | `image_am6z2v79` | 아들 + 지하철 | 확인 대기 |
-| 16 | `image_7njnbq8h` | 엄마 + 시골집 외관 | 확인 대기 |
-| 17 | `image_wyden4vu` | 엄마 + 아빠 + 거실 | 확인 대기 (장화 → 양말로 수정) |
-| 18 | `image_e4mmpqa6` | 아빠 + 거실 | 확인 대기 |
-| 19 | `image_nqt6xy2y` | 아빠 + 시골집 외관 | 확인 대기 |
-| 20 | `image_dfdrfkj3` | 아들 + 지하철 | 확인 대기 |
-| 21 | `image_xha37h5s` | 아들 + 엄마 + 아빠 + 거실 | 확인 대기 |
-| 22 | `image_v8b6p598` | 엄마 + 아들 + 거실 | 확인 대기 |
-| 23 | `image_rx2xgcdk` | 지하철 | 확인 대기 |
-| 24 | `image_4r96s27u` | 아들 + 지하철 | 확인 대기 |
-| 25 | `image_zxsrrjbj` | 시골집 외관 | 확인 대기 |
-| 26 | `image_4kkrejq6` | 아들 + 지하철 | 확인 대기 |
-| 27 | `image_vkrz2fy6` | 아들 + 승강장 | 확인 대기 |
-| 28 | `image_hurge694` | 골목 | 확인 대기 |
-| 29 | `image_984ed9x9` | 아들 + 골목 | 확인 대기 |
-| 30 | `image_beznf9vm` | 아들 + 골목 | 확인 대기 |
-| 31 | `image_e5q7aqj2` | 아들 + 골목 | 확인 대기 |
-| 32 | `image_pw4e45en` | 엄마 + 아빠 + 시골집 외관 | 확인 대기 |
-| 33 | `image_nesb94m2` | 아들 + 골목 | 확인 대기 |
-| 34 | `image_sddshgdb` | 엄마 + 아빠 + 시골집 외관 | 확인 대기 |
-| 35 | `image_mcwmta6v` | 아들 + 원룸 | 확인 대기 |
-| 36 | `image_snd2bmn2` | 시골집 외관 | 확인 대기 |
+| # | 이미지 asset ID | 참조 | 이미지 | 영상 asset ID |
+|---|---|---|---|---|
+| 01 | `image_kas5wp2b` | 없음 (krea2) | 확정 | `video_dyzhttvx` |
+| 02 | `image_6vfdj9r9` | 아들 + 지하철 | 확정 | `video_pvnmqmbk` |
+| 03 | `image_dfr3eakp` | 아들 + 지하철 | 확정 | `video_b3pt5n2k` |
+| 04 | `image_uash7cqj` | 아들 + 지하철 | 확정 | `video_9xuh5khq` |
+| 05 | `image_8r6qzpjv` | 아들 + 지하철 | 확정 | `video_af7593q2` |
+| 06 | `image_jxku6vj4` | 아들 + 지하철 | 확정 | `video_wynntrh4` |
+| 07 | `image_48tbzf8y` | 엄마 + 거실 | 확정 | `video_h6mhpe2p` |
+| 08 | `image_2bqthncz` | 엄마 + 거실 | 확정 | `video_xt8ws4pp` |
+| 09 | `image_jj25whds` | 아들 + 사무실 | 확정 | `video_drx5bvx3` |
+| 10 | `image_cgcwszdn` | 아들 + 지하철 | 확정 | `video_qkguaqng` |
+| 11 | `image_cqjv3hwa` | 엄마 + 거실 | 확정 | `video_uqsx2j28` |
+| 12 | `image_367maxtg` | 아들 + 지하철 | 확정 | `video_p9qnwgq7` |
+| 13 | `image_6854xz7m` | 승강장 | 확정 | `video_btuvu8a4` |
+| 14 | `image_6jtwpvtc` | 아들 + 지하철 | 확정 | `video_wwxtaugx` |
+| 15 | `image_am6z2v79` | 아들 + 지하철 | 확정 | `video_s92mk8xn` |
+| 16 | `image_7njnbq8h` | 엄마 + 시골집 외관 | 확정 | `video_s5sns65e` |
+| 17 | `image_wyden4vu` | 엄마 + 아빠 + 거실 | 확정 (장화 → 양말로 수정) | `video_gtchfznh` |
+| 18 | `image_e4mmpqa6` | 아빠 + 거실 | 확정 | `video_a9wm2g5w` |
+| 19 | `image_nqt6xy2y` | 아빠 + 시골집 외관 | 확정 | `video_gk78gzsn` |
+| 20 | `image_dfdrfkj3` | 아들 + 지하철 | 확정 | `video_aaw7uhd4` |
+| 21 | `image_xha37h5s` | 아들 + 엄마 + 아빠 + 거실 | 확정 | `video_kh5qzefy` |
+| 22 | `image_v8b6p598` | 엄마 + 아들 + 거실 | 확정 | `video_t3s23g2d` |
+| 23 | `image_rx2xgcdk` | 지하철 | 확정 | `video_5wmmgrbz` |
+| 24 | `image_4r96s27u` | 아들 + 지하철 | 확정 | `video_t752s33g` |
+| 25 | `image_zxsrrjbj` | 시골집 외관 | 확정 | `video_aj6vhsms` |
+| 26 | `image_4kkrejq6` | 아들 + 지하철 | 확정 | `video_73bhrssb` |
+| 27 | `image_vkrz2fy6` | 아들 + 승강장 | 확정 | `video_nmj3psmj` |
+| 28 | `image_hurge694` | 골목 | 확정 | `video_wk7mftej` |
+| 29 | `image_984ed9x9` | 아들 + 골목 | 확정 | `video_tyxh9pg6` |
+| 30 | `image_beznf9vm` | 아들 + 골목 | 확정 | `video_3fvqbvtv` |
+| 31 | `image_e5q7aqj2` | 아들 + 골목 | 확정 | `video_z84mezjn` |
+| 32 | `image_pw4e45en` | 엄마 + 아빠 + 시골집 외관 | 확정 | `video_hmksmnzp` |
+| 33 | `image_nesb94m2` | 아들 + 골목 | 확정 | `video_6yp5hgbn` |
+| 34 | `image_sddshgdb` | 엄마 + 아빠 + 시골집 외관 | 확정 | `video_xwbjjcef` |
+| 35 | `image_mcwmta6v` | 아들 + 원룸 | 확정 | `video_fdaxpw2w` |
+| 36 | `image_snd2bmn2` | 시골집 외관 | 확정 | `video_u3utbftf` |
