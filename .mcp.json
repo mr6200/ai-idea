@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "digen-agent": {
+      "type": "http",
+      "url": "https://api.digen.ai/v2/gateway/agent/openapi/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DIGEN_API_KEY}"
+      }
+    }
+  }
+}
