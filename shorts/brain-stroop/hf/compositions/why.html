@@ -1,0 +1,34 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#why-q { opacity: 0; }</style>
+<div id="root" data-composition-id="why" data-width="1080" data-height="1920">
+<div id="why-q" class="q" style="top:330px; font-size:80px;">왜 느려질까?</div><div id="why-w" style="position:absolute; left:320px; top:455px; width:440px; white-space:nowrap; text-align:center; font-family:'Black Han Sans'; font-size:170px; color:#4D8BFF; opacity:0;">빨강</div><div id="why-a" style="position:absolute; left:90px; top:760px; width:420px; padding:22px; border-radius:24px; background:#FFD23F; color:#111; text-align:center; font-family:'Black Han Sans'; font-size:52px; opacity:0;">글자 읽기<div style="font-family:'Do Hyeon'; font-size:38px;">자동 · 빠름</div></div><div id="why-b" style="position:absolute; left:570px; top:760px; width:420px; padding:22px; border-radius:24px; background:#3DE0FF; color:#111; text-align:center; font-family:'Black Han Sans'; font-size:52px; opacity:0;">색 말하기<div style="font-family:'Do Hyeon'; font-size:38px;">일부러 · 느림</div></div><div id="why-x" style="position:absolute; left:340px; top:950px; width:400px; text-align:center; font-family:'Black Han Sans'; font-size:120px; color:#FF5D8F; opacity:0;">충돌!</div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="why-brain" opacity="0"><ellipse cx="540" cy="1110" rx="250" ry="150" fill="#ffffff10" stroke="#FFFFFF" stroke-width="8"/><path d="M290,1110 A250,150 0 0 1 470,968 L470,1252 A250,150 0 0 1 290,1110 Z" fill="#FF5D8F" fill-opacity="0.75"/><text x="380" y="1125" font-family="Black Han Sans" font-size="46" fill="#fff" text-anchor="middle">앞쪽</text><text x="640" y="1125" font-family="Do Hyeon" font-size="44" fill="#C9CDE0" text-anchor="middle">뇌</text></g></svg>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#why-q", {opacity: 0, scale: 1.3}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 0.10);
+tl.fromTo("#why-w", {opacity: 0, scale: 1.2}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 0.40);
+tl.fromTo("#why-a", {opacity: 0, x: -120}, {opacity: 1, x: 0, duration: 0.4, ease: "power3.out"}, 1.3);
+tl.fromTo("#why-b", {opacity: 0, x: 120}, {opacity: 1, x: 0, duration: 0.4, ease: "power3.out"}, 3.7);
+tl.to("#why-a", {x: 40, duration: 0.25, ease: "power2.in"}, 4.7);
+tl.to("#why-b", {x: -40, duration: 0.25, ease: "power2.in"}, 4.7);
+tl.fromTo("#why-x", {opacity: 0, scale: 2}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.95);
+tl.to("#why-x", {opacity: 0, duration: 0.3}, 6.7);
+tl.fromTo("#why-brain", {opacity: 0}, {opacity: 1, duration: 0.4}, 7.3);
+window.__timelines["why"] = tl;
+</script>
+</template>

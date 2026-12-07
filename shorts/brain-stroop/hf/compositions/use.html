@@ -1,0 +1,26 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+</style>
+<div id="root" data-composition-id="use" data-width="1080" data-height="1920">
+<div id="use-card" style="position:absolute; left:190px; top:560px; width:700px; height:640px; border-radius:30px; background:#F4F1E8; opacity:0;"><div style="position:absolute; left:250px; top:-26px; width:200px; height:60px; border-radius:14px; background:#8B93B8;"></div><div style="position:absolute; left:0; right:0; top:80px; text-align:center; font-family:'Black Han Sans'; font-size:72px; color:#222;">주의력 검사</div><div style="position:absolute; left:90px; top:220px; font-family:'Do Hyeon'; font-size:50px; color:#333;"><span style="color:#2ED47A">■</span> 집중력</div><div style="position:absolute; left:90px; top:330px; font-family:'Do Hyeon'; font-size:50px; color:#333;"><span style="color:#FF4545">■</span> 방해 참기</div><div style="position:absolute; left:90px; top:440px; font-family:'Do Hyeon'; font-size:50px; color:#333;"><span style="color:#4D8BFF">■</span> 빠른 판단</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#use-card", {opacity: 0, y: 80, rotation: -4}, {opacity: 1, y: 0, rotation: 0, duration: 0.5, ease: "back.out(1.6)"}, 0.2);
+window.__timelines["use"] = tl;
+</script>
+</template>

@@ -1,0 +1,26 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+</style>
+<div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+<div id="hook-tag" class="tag" style="top:0px; top:300px">스트룹 테스트</div><div id="hook-q" class="q" style="top:390px; font-size:70px;">글자 말고 <span style='color:#FFD23F'>색깔</span>을 말하세요</div><div id="hook-w" style="position:absolute; left:80px; top:674px; width:920px; white-space:nowrap; text-align:center; font-family:'Black Han Sans'; font-size:300px; color:#FF4545; opacity:0;">초록</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#hook-w", {opacity: 1, scale: 1}, {opacity: 1, scale: 1.06, duration: 3, ease: "sine.inOut"}, 0);
+window.__timelines["hook"] = tl;
+</script>
+</template>

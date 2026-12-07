@@ -48,6 +48,7 @@
 | **세계의 미스터리 13화.** 중국이 진시황릉을 열지 않는 이유 | `shorts/qin-tomb/` | 완성 (56초 + 썸네일 1.5초, 사용자 선택 주제 · 제목, 실제 사진 7(CC BY · CC BY-SA, 배치도 포함) + AI 영상 3 + AI 사진 3, RunPod 약 $1.25) |
 | **세계의 미스터리 14화.** 잉카는 왜 마추픽추를 버렸을까? | `shorts/machu-picchu/` | 완성 (54초 + 썸네일 1.5초, 사용자 선택 주제 · 추천 제목, 실제 사진 7(1911~1912 빙엄 탐사대 공공 영역 4 + CC BY · CC BY-SA 3) + AI 영상 3 + AI 사진 3, RunPod 약 $1.28) |
 | **뇌의 비밀 1화.** 어느 선이 더 길까? 99%가 틀리는 착시 | `shorts/brain-illusions/` | 완성 (53초 + 썸네일 1.5초, 새 시리즈 · 체험형 그래픽, 첫 HyperFrames 편 + earshot 효과음 + Whisper large-v3-turbo 검사, AI 이미지 2, RunPod 약 $0.11) |
+| **뇌의 비밀 2화.** 이 글자 무슨 색이에요? 10초 뇌 테스트 | `shorts/brain-stroop/` | 완성 (58초 + 썸네일 1.5초, 스트룹 효과 체험형 그래픽, HyperFrames + earshot, RunPod $0) |
 
 ## 0. 환경 준비
 

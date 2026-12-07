@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#slow-q { opacity: 0; }</style>
+<div id="root" data-composition-id="slow" data-width="1080" data-height="1920">
+<div id="slow-q" class="q" style="top:390px; font-size:92px;">더 느려졌죠?</div><div id="slow-card" style="position:absolute; left:140px; top:640px; width:800px; padding:50px 40px; border-radius:30px; background:#ffffff10; border:4px solid #3DE0FF; text-align:center; opacity:0;"><div style="font-family:'Do Hyeon'; font-size:52px; color:#3DE0FF;">1935년 · 존 리들리 스트룹</div><div style="font-family:'Black Han Sans'; font-size:112px; color:#FFFFFF; margin-top:18px;">스트룹 효과</div><div style="font-family:'Do Hyeon'; font-size:46px; color:#C9CDE0; margin-top:18px;">글자와 색이 다르면 느려진다</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#slow-q", {opacity: 0, scale: 1.3}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 0.15);
+tl.fromTo("#slow-card", {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: 0.5, ease: "power3.out"}, 1.9);
+tl.fromTo("#slow-card", {scale: 1}, {scale: 1.04, duration: 3.4, ease: "sine.inOut"}, 2.4);
+window.__timelines["slow"] = tl;
+</script>
+</template>

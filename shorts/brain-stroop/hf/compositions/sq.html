@@ -1,0 +1,31 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+</style>
+<div id="root" data-composition-id="sq" data-width="1080" data-height="1920">
+<div id="sq-tag" class="tag" style="top:0px; top:300px">연습 ① 색깔 네모</div><div id="sq0" style="position:absolute; left:190px; top:550px; width:220px; height:180px; border-radius:22px; background:#FF4545; opacity:0;"></div><div id="sq1" style="position:absolute; left:670px; top:550px; width:220px; height:180px; border-radius:22px; background:#4D8BFF; opacity:0;"></div><div id="sq2" style="position:absolute; left:190px; top:790px; width:220px; height:180px; border-radius:22px; background:#2ED47A; opacity:0;"></div><div id="sq3" style="position:absolute; left:670px; top:790px; width:220px; height:180px; border-radius:22px; background:#FFD23F; opacity:0;"></div><div id="sq4" style="position:absolute; left:190px; top:1030px; width:220px; height:180px; border-radius:22px; background:#B46BFF; opacity:0;"></div><div id="sq5" style="position:absolute; left:670px; top:1030px; width:220px; height:180px; border-radius:22px; background:#4D8BFF; opacity:0;"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#sq0", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 2.90);
+tl.fromTo("#sq1", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 3.32);
+tl.fromTo("#sq2", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 3.74);
+tl.fromTo("#sq3", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.16);
+tl.fromTo("#sq4", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.58);
+tl.fromTo("#sq5", {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 5.00);
+window.__timelines["sq"] = tl;
+</script>
+</template>

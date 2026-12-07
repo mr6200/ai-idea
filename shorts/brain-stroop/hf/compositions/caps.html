@@ -1,0 +1,34 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; }
+.cap { position: absolute; left: 0; right: 0; top: 1340px; display: flex; justify-content: center; }
+.cap span { display: inline-block; padding: 18px 40px; border-radius: 16px; background: rgba(0,0,0,0.34);
+  font-family: 'Do Hyeon'; font-size: 54px; line-height: 1.3; color: #fff; text-align: center;
+  -webkit-text-stroke: 7px rgba(0,0,0,0.7); paint-order: stroke fill; }
+</style>
+<div id="root" data-composition-id="caps" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+<div id="cap00" class="clip cap" data-start="0.3" data-duration="2.8" data-track-index="0"><span>글자 말고, 이 글자의 색깔을 말해 보세요</span></div>
+<div id="cap01" class="clip cap" data-start="3.9" data-duration="2.3" data-track-index="0"><span>생각보다 헷갈리죠? 연습부터 해 볼게요</span></div>
+<div id="cap02" class="clip cap" data-start="6.5" data-duration="2.8" data-track-index="0"><span>먼저 색깔 네모예요.<br>소리 내서 빨리 말해 보세요</span></div>
+<div id="cap03" class="clip cap" data-start="12.4" data-duration="2.2" data-track-index="0"><span>쉽죠? 이번엔 글자와 색이 같아요</span></div>
+<div id="cap04" class="clip cap" data-start="17.7" data-duration="2.8" data-track-index="0"><span>이제 진짜예요.<br>글자 말고 색깔만 말하세요!</span></div>
+<div id="cap05" class="clip cap" data-start="25.3" data-duration="1.5" data-track-index="0"><span>아까보다 훨씬 느려졌죠?</span></div>
+<div id="cap06" class="clip cap" data-start="26.9" data-duration="4.2" data-track-index="0"><span>1935년 미국 심리학자<br>스트룹이 발표해서<br>스트룹 효과라고 불러요</span></div>
+<div id="cap07" class="clip cap" data-start="31.4" data-duration="3.2" data-track-index="0"><span>글을 익힌 뇌는<br>글자를 보면 저절로 읽어 버려요</span></div>
+<div id="cap08" class="clip cap" data-start="34.8" data-duration="3.2" data-track-index="0"><span>색을 말하려는 뇌와<br>글자를 읽은 뇌가<br>서로 부딪치는 거죠</span></div>
+<div id="cap09" class="clip cap" data-start="38.1" data-duration="3.4" data-track-index="0"><span>그 충돌을 정리하느라<br>뇌의 앞쪽이 바빠지고,<br>시간이 더 걸려요</span></div>
+<div id="cap10" class="clip cap" data-start="41.7" data-duration="2.9" data-track-index="0"><span>그래서 이 테스트는<br>집중력을 재는 검사에도 쓰여요</span></div>
+<div id="cap11" class="clip cap" data-start="44.9" data-duration="2.2" data-track-index="0"><span>마지막 도전!<br>이번엔 더 빨리 넘어가요</span></div>
+<div id="cap12" class="clip cap" data-start="50.3" data-duration="2.6" data-track-index="0"><span>몇 개나 맞혔나요?<br>댓글로 알려 주세요</span></div>
+<div id="cap13" class="clip cap" data-start="53.0" data-duration="2.7" data-track-index="0"><span>더 많은 뇌의 비밀이 궁금하다면<br>구독해 주세요</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines["caps"] = tl;
+</script>
+</template>
