@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#t2-n, #t2-st { opacity: 0; }</style>
+<div id="root" data-composition-id="test2" data-width="1080" data-height="1920">
+<div id="t2-card" data-hold style="position:absolute; left:40px; top:560px; width:1000px; height:520px; border-radius:36px; background:#F7F7F2;"></div><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="t2-x"><line x1="145.0" y1="820" x2="215.0" y2="820" stroke="#111" stroke-width="12"/><line x1="180" y1="785.0" x2="180" y2="855.0" stroke="#111" stroke-width="12"/></g><line x1="330" y1="820" x2="860" y2="820" stroke="#111" stroke-width="16"/><line x1="940" y1="820" x2="1010" y2="820" stroke="#111" stroke-width="16"/></svg><div id="t2-q" class="q" style="top:380px; font-size:72px;">끊어진 선 · 똑같이!</div><div id="t2-n" class="note" style="top:1120px; ">왼쪽 눈 감고 ✚만 보며 앞뒤로 ↕</div><div id="t2-st" class="stamp" style="top:380px; background:#FF5D8F;">이어져 보이죠?</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#t2-n", {opacity: 0, xPercent: -50}, {opacity: 1, xPercent: -50, duration: 0.3}, 1.20);
+tl.to("#t2-q", {opacity: 0, duration: 0.2}, 7.30);
+tl.fromTo("#t2-st", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 7.50);
+window.__timelines["test2"] = tl;
+</script>
+</template>

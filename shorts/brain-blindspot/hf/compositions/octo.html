@@ -1,0 +1,29 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.tag { position: absolute; left: 50%; top: 300px; transform: translateX(-50%); padding: 10px 30px; border-radius: 40px;
+       border: 3px solid #3DE0FF; color: #3DE0FF; font-family: 'Do Hyeon'; font-size: 40px; white-space: nowrap; }
+.q { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #FFFFFF;
+     font-family: 'Black Han Sans'; font-size: 78px; line-height: 1.15; }
+.stamp { position: absolute; left: 50%; padding: 14px 44px; border-radius: 60px; background: #FF5D8F; color: #FFFFFF;
+         font-family: 'Black Han Sans'; font-size: 64px; white-space: nowrap; box-shadow: 0 8px 0 #0006; }
+.note { position: absolute; left: 50%; padding: 12px 34px; border-radius: 16px; background: #000a; color: #FFFFFF;
+        border-left: 10px solid #FFD23F; font-family: 'Do Hyeon'; font-size: 46px; white-space: nowrap; }
+#oc-a, #oc-b, #oc-t { opacity: 0; }</style>
+<div id="root" data-composition-id="octo" data-width="1080" data-height="1920">
+<img id="oc-img" src="assets/img/octopus.jpg" style="position:absolute; left:40px; top:400px; width:1000px; height:500px; object-fit:cover; border-radius:28px; border:6px solid #FFFFFF; opacity:0;"><svg class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="oc-a"><line x1="130" y1="1040" x2="450" y2="1040" stroke="#FF5D8F" stroke-width="6"/><circle cx="140" cy="1080" r="11" fill="#FF8A3D"/><circle cx="170" cy="1080" r="11" fill="#FF8A3D"/><circle cx="200" cy="1080" r="11" fill="#FF8A3D"/><circle cx="230" cy="1080" r="11" fill="#FF8A3D"/><circle cx="260" cy="1080" r="11" fill="#FF8A3D"/><circle cx="290" cy="1080" r="11" fill="#FF8A3D"/><circle cx="320" cy="1080" r="11" fill="#FF8A3D"/><circle cx="350" cy="1080" r="11" fill="#FF8A3D"/><circle cx="380" cy="1080" r="11" fill="#FF8A3D"/><circle cx="410" cy="1080" r="11" fill="#FF8A3D"/><circle cx="440" cy="1080" r="11" fill="#FF8A3D"/><rect x="275" y="1060" width="30" height="40" fill="#070A1C"/><line x1="290" y1="1040" x2="290" y2="1180" stroke="#FF5D8F" stroke-width="10"/><text x="290" y="990" font-family="Black Han Sans" font-size="46" fill="#FFFFFF" text-anchor="middle">사람 · 구멍 O</text></g><g id="oc-b"><line x1="630" y1="1120" x2="950" y2="1120" stroke="#FF5D8F" stroke-width="6"/><circle cx="640" cy="1080" r="11" fill="#FF8A3D"/><circle cx="670" cy="1080" r="11" fill="#FF8A3D"/><circle cx="700" cy="1080" r="11" fill="#FF8A3D"/><circle cx="730" cy="1080" r="11" fill="#FF8A3D"/><circle cx="760" cy="1080" r="11" fill="#FF8A3D"/><circle cx="790" cy="1080" r="11" fill="#FF8A3D"/><circle cx="820" cy="1080" r="11" fill="#FF8A3D"/><circle cx="850" cy="1080" r="11" fill="#FF8A3D"/><circle cx="880" cy="1080" r="11" fill="#FF8A3D"/><circle cx="910" cy="1080" r="11" fill="#FF8A3D"/><circle cx="940" cy="1080" r="11" fill="#FF8A3D"/><text x="790" y="990" font-family="Black Han Sans" font-size="46" fill="#FFD23F" text-anchor="middle">문어 · 구멍 X</text></g><text x="540" y="1240" font-family="Do Hyeon" font-size="38" fill="#C9CDE0" text-anchor="middle">분홍 = 신경, 주황 = 빛 세포 (빛은 위에서)</text></svg><div id="oc-t" class="tag" style="top:0px; top:330px; font-size:32px;">AI 이미지 · 문어의 눈</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#oc-img", {opacity: 0, scale: 1.05}, {opacity: 1, scale: 1, duration: 0.5}, 0.1);
+tl.fromTo("#oc-t", {opacity: 0}, {opacity: 1, duration: 0.3}, 0.3);
+tl.fromTo("#oc-a", {opacity: 0}, {opacity: 1, duration: 0.3}, 2.60);
+tl.fromTo("#oc-b", {opacity: 0}, {opacity: 1, duration: 0.3}, 3.80);
+window.__timelines["octo"] = tl;
+</script>
+</template>

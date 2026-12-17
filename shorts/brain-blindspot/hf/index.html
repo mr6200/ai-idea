@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #070A1C; }
+#root { width: 100%; height: 100%; position: relative; }
+#bg { position: absolute; inset: 0; z-index: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 2px, transparent 2px 90px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 2px, transparent 2px 90px),
+    radial-gradient(ellipse at 50% 40%, #11163A 0%, #070A1C 75%); }
+#label { position: absolute; left: 0; right: 0; top: 168px; text-align: center; z-index: 4; color: #FFD23F;
+  font-family: 'Do Hyeon'; font-size: 40px; letter-spacing: 8px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="62" data-width="1080" data-height="1920">
+<div id="bg"></div>
+<div id="label" class="clip" data-start="0" data-duration="62" data-track-index="3">뇌의 비밀</div>
+<div id="test1" data-composition-id="test1" data-composition-src="compositions/test1.html" data-start="0.0" data-duration="21.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="eye" data-composition-id="eye" data-composition-src="compositions/eye.html" data-start="21.6" data-duration="7.25" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="why" data-composition-id="why" data-composition-src="compositions/why.html" data-start="28.85" data-duration="6.85" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="test2" data-composition-id="test2" data-composition-src="compositions/test2.html" data-start="35.7" data-duration="10.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="hist" data-composition-id="hist" data-composition-src="compositions/hist.html" data-start="46.5" data-duration="3.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="octo" data-composition-id="octo" data-composition-src="compositions/octo.html" data-start="50.4" data-duration="5.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="56.3" data-duration="5.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="caps" data-composition-id="caps" data-composition-src="compositions/caps.html" data-start="0" data-duration="62" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:5"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
