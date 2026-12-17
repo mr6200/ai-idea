@@ -1,0 +1,35 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; }
+.cap { position: absolute; left: 0; right: 0; top: 1340px; display: flex; justify-content: center; }
+.cap span { display: inline-block; padding: 18px 40px; border-radius: 22px; background: rgba(12,8,32,0.55);
+  border: 2px solid rgba(255,255,255,0.18);
+  font-family: 'Do Hyeon'; font-size: 54px; line-height: 1.3; color: #fff; text-align: center;
+  -webkit-text-stroke: 7px rgba(0,0,0,0.7); paint-order: stroke fill; }
+</style>
+<div id="root" data-composition-id="caps" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+<div id="cap00" class="clip cap" data-start="0.3" data-duration="1.9" data-track-index="0"><span>딱 한 곳이 달라요.<br>찾아보세요!</span></div>
+<div id="cap01" class="clip cap" data-start="7.8" data-duration="3.0" data-track-index="0"><span>정답은 여기!<br>커다란 시계가 통째로 사라졌어요</span></div>
+<div id="cap02" class="clip cap" data-start="11.3" data-duration="2.5" data-track-index="0"><span>이렇게 큰 변화도 놓치는 걸<br>변화맹이라고 해요</span></div>
+<div id="cap03" class="clip cap" data-start="14.3" data-duration="4.0" data-track-index="0"><span>1997년 실험에선 그림 사이에<br>0.08초 빈 화면만 넣었는데</span></div>
+<div id="cap04" class="clip cap" data-start="18.4" data-duration="2.8" data-track-index="0"><span>1초면 찾던 변화를<br>10초 넘게 못 찾기도 했어요</span></div>
+<div id="cap05" class="clip cap" data-start="21.6" data-duration="2.5" data-track-index="0"><span>원래는 바뀐 곳이 깜빡여서<br>눈길을 끌거든요</span></div>
+<div id="cap06" class="clip cap" data-start="24.2" data-duration="2.7" data-track-index="0"><span>그런데 빈 화면이 끼면<br>그 신호가 묻혀 버려요</span></div>
+<div id="cap07" class="clip cap" data-start="27.3" data-duration="2.0" data-track-index="0"><span>이번엔 거리예요.<br>다시 찾아보세요!</span></div>
+<div id="cap08" class="clip cap" data-start="35.0" data-duration="2.5" data-track-index="0"><span>정답! 커다란 버스 색이<br>통째로 바뀌었어요</span></div>
+<div id="cap09" class="clip cap" data-start="37.9" data-duration="3.8" data-track-index="0"><span>사람이 바뀌어도 그럴까요?<br>1998년 미국의 실험이에요</span></div>
+<div id="cap10" class="clip cap" data-start="41.9" data-duration="2.7" data-track-index="0"><span>길을 묻던 사람이,<br>문짝이 지나가는 순간 바뀌었어요</span></div>
+<div id="cap11" class="clip cap" data-start="44.8" data-duration="4.5" data-track-index="0"><span>키도, 옷도, 목소리도 달랐는데<br>15명 중 8명이 몰랐대요</span></div>
+<div id="cap12" class="clip cap" data-start="49.7" data-duration="3.6" data-track-index="0"><span>뇌는 모든 걸 저장하지 않고,<br>주의를 준 것만 기억하거든요</span></div>
+<div id="cap13" class="clip cap" data-start="53.7" data-duration="2.7" data-track-index="0"><span>더 많은 뇌의 비밀이 궁금하다면<br>구독해 주세요</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines["caps"] = tl;
+</script>
+</template>

@@ -1,0 +1,60 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.wrap { position: absolute; inset: 0; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.card { position: absolute; left: 70px; top: 250px; width: 940px; height: 1040px; border-radius: 34px; overflow: hidden;
+        border: 10px solid #FFFFFF; box-shadow: 0 30px 70px #000a, 0 0 0 3px #ffffff30; background: #222; }
+.card .zoom { position: absolute; inset: 0; }
+.card img { position: absolute; left: 0; width: 940px; height: 1671px; }
+.blank { position: absolute; inset: 0; background: #808080; }
+.chip { position: absolute; padding: 10px 28px; border-radius: 40px; font-family: 'Black Han Sans'; font-size: 44px;
+        color: #0C0820; background: #FFE14D; box-shadow: 0 6px 0 #0007; white-space: nowrap; }
+.stamp { position: absolute; left: 50%; padding: 16px 48px; border-radius: 60px; color: #FFFFFF;
+         background: linear-gradient(90deg, #FF4FA3, #8B5CF6); font-family: 'Black Han Sans'; font-size: 66px;
+         white-space: nowrap; box-shadow: 0 10px 0 #0008, 0 0 40px #FF4FA388; }
+.glass { position: absolute; border-radius: 30px; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2);
+         box-shadow: 0 20px 50px #0006; }
+.grad { background: linear-gradient(100deg, #FFE14D 0%, #FF4FA3 55%, #3DE0FF 100%); -webkit-background-clip: text;
+        background-clip: text; color: transparent; }
+.label { font-family: 'Do Hyeon'; color: #FFFFFF; }
+#dr-chip, #dr-f1, #dr-f3, #dr-arrow, #dr-diff, #dr-leg { opacity: 0; } .dr-pp { opacity: 0; }</style>
+<div id="root" data-composition-id="door" data-width="1080" data-height="1920">
+<div class="wrap" id="door-w"><div id="dr-card" class="card"><img id="dr-1" src="assets/img/door1.jpg" style="top:-180px;"><img id="dr-3" src="assets/img/door3.jpg" style="top:-180px; opacity:0;"></div><img id="dr-door" src="assets/img/door.jpg" style="position:absolute; left:0; top:200px; width:540px; height:1133px; border-radius:8px; box-shadow: 30px 0 60px #000c;"><div id="dr-chip" class="chip" style="left:50%; top:200px;">1998년 | 미국 대학 캠퍼스</div><div id="dr-f1" style="position:absolute; left:90px; top:300px; width:420px; height:460px; border-radius:22px; overflow:hidden; border:7px solid #FFFFFF; box-shadow:0 16px 40px #0009; background:#222; "><img src="assets/img/door1.jpg" style="position:absolute; left:-60px; top:-390px; width:1080px; height:1920px;"></div><div id="dr-f3" style="position:absolute; left:570px; top:300px; width:420px; height:460px; border-radius:22px; overflow:hidden; border:7px solid #FFFFFF; box-shadow:0 16px 40px #0009; background:#222; "><img src="assets/img/door3.jpg" style="position:absolute; left:-90px; top:-610px; width:1080px; height:1920px;"></div><div id="dr-arrow" style="position:absolute; left:490px; top:470px; width:100px; text-align:center; font-family:'Black Han Sans'; font-size:64px; color:#FFE14D;">VS</div><div id="dr-diff" class="label" style="position:absolute; left:0; right:0; top:790px; text-align:center; font-size:46px;"><span style="color:#FFE14D;">키</span>,&nbsp;<span style="color:#FFE14D;">옷</span>,&nbsp;<span style="color:#FFE14D;">목소리</span>&nbsp;모두 다름</div><svg id="dr-ppl" class="fig" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g class="dr-pp" id="dr-p0"><circle cx="160" cy="880" r="24" fill="#ffffff55"/><path d="M120,965 Q120,912 160,912 Q200,912 200,965 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p1"><circle cx="350" cy="880" r="24" fill="#ffffff55"/><path d="M310,965 Q310,912 350,912 Q390,912 390,965 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p2"><circle cx="540" cy="880" r="24" fill="#ffffff55"/><path d="M500,965 Q500,912 540,912 Q580,912 580,965 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p3"><circle cx="730" cy="880" r="24" fill="#ffffff55"/><path d="M690,965 Q690,912 730,912 Q770,912 770,965 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p4"><circle cx="920" cy="880" r="24" fill="#ffffff55"/><path d="M880,965 Q880,912 920,912 Q960,912 960,965 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p5"><circle cx="160" cy="992" r="24" fill="#ffffff55"/><path d="M120,1077 Q120,1024 160,1024 Q200,1024 200,1077 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p6"><circle cx="350" cy="992" r="24" fill="#ffffff55"/><path d="M310,1077 Q310,1024 350,1024 Q390,1024 390,1077 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p7"><circle cx="540" cy="992" r="24" fill="#ffffff55"/><path d="M500,1077 Q500,1024 540,1024 Q580,1024 580,1077 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p8"><circle cx="730" cy="992" r="24" fill="#ffffff55"/><path d="M690,1077 Q690,1024 730,1024 Q770,1024 770,1077 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p9"><circle cx="920" cy="992" r="24" fill="#ffffff55"/><path d="M880,1077 Q880,1024 920,1024 Q960,1024 960,1077 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p10"><circle cx="160" cy="1104" r="24" fill="#ffffff55"/><path d="M120,1189 Q120,1136 160,1136 Q200,1136 200,1189 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p11"><circle cx="350" cy="1104" r="24" fill="#ffffff55"/><path d="M310,1189 Q310,1136 350,1136 Q390,1136 390,1189 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p12"><circle cx="540" cy="1104" r="24" fill="#ffffff55"/><path d="M500,1189 Q500,1136 540,1136 Q580,1136 580,1189 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p13"><circle cx="730" cy="1104" r="24" fill="#ffffff55"/><path d="M690,1189 Q690,1136 730,1136 Q770,1136 770,1189 Z" fill="#ffffff55"/></g><g class="dr-pp" id="dr-p14"><circle cx="920" cy="1104" r="24" fill="#ffffff55"/><path d="M880,1189 Q880,1136 920,1136 Q960,1136 960,1189 Z" fill="#ffffff55"/></g></svg><div id="dr-leg" style="position:absolute; left:0; right:0; top:1222px; text-align:center; font-family:'Black Han Sans'; font-size:48px;"><span style="color:#FF4FA3;">● 몰랐음 8</span>&nbsp;&nbsp;&nbsp;<span style="color:#3DE0FF;">● 알아챔 7</span></div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#door-w", {opacity: 0, y: 50, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out"}, 0);
+tl.fromTo("#dr-chip", {opacity: 0, scale: 1.4, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.35, ease: "back.out(2)"}, 1.70);
+tl.fromTo("#dr-card", {rotation: -1}, {rotation: 1, duration: 6, ease: "sine.inOut"}, 0);
+tl.fromTo("#dr-door", {x: -620}, {x: 1180, duration: 1.8, ease: "none"}, 5.20);
+tl.set("#dr-3", {opacity: 1}, 6.32);
+tl.to("#dr-chip", {opacity: 0, duration: 0.2}, 5.00);
+tl.to("#dr-card", {opacity: 0, scale: 0.9, duration: 0.3}, 7.00);
+tl.fromTo("#dr-f1, #dr-f3", {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: 0.4, stagger: 0.15, ease: "back.out(1.6)"}, 7.20);
+tl.fromTo("#dr-arrow", {opacity: 0, scale: 1.5}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 7.60);
+tl.fromTo("#dr-diff", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 7.90);
+tl.fromTo(".dr-pp", {opacity: 0, scale: 0.5, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, duration: 0.25, stagger: 0.04}, 8.70);
+tl.to("#dr-p0 circle, #dr-p0 path", {fill: "#FF4FA3", duration: 0.15}, 9.50);
+tl.to("#dr-p2 circle, #dr-p2 path", {fill: "#FF4FA3", duration: 0.15}, 9.62);
+tl.to("#dr-p3 circle, #dr-p3 path", {fill: "#FF4FA3", duration: 0.15}, 9.74);
+tl.to("#dr-p5 circle, #dr-p5 path", {fill: "#FF4FA3", duration: 0.15}, 9.86);
+tl.to("#dr-p7 circle, #dr-p7 path", {fill: "#FF4FA3", duration: 0.15}, 9.98);
+tl.to("#dr-p9 circle, #dr-p9 path", {fill: "#FF4FA3", duration: 0.15}, 10.10);
+tl.to("#dr-p11 circle, #dr-p11 path", {fill: "#FF4FA3", duration: 0.15}, 10.22);
+tl.to("#dr-p13 circle, #dr-p13 path", {fill: "#FF4FA3", duration: 0.15}, 10.34);
+tl.to("#dr-p1 circle, #dr-p1 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p4 circle, #dr-p4 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p6 circle, #dr-p6 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p8 circle, #dr-p8 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p10 circle, #dr-p10 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p12 circle, #dr-p12 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.to("#dr-p14 circle, #dr-p14 path", {fill: "#3DE0FF", duration: 0.15}, 10.10);
+tl.fromTo("#dr-leg", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 9.70);
+window.__timelines["door"] = tl;
+</script>
+</template>

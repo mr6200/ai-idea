@@ -1,0 +1,86 @@
+<template>
+<style>
+@font-face { font-family: 'Black Han Sans'; src: url('assets/fonts/BlackHanSans-Regular.ttf'); }
+@font-face { font-family: 'Do Hyeon'; src: url('assets/fonts/DoHyeon-Regular.ttf'); }
+@font-face { font-family: 'Jua'; src: url('assets/fonts/Jua-Regular.ttf'); }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.wrap { position: absolute; inset: 0; }
+.fig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.card { position: absolute; left: 70px; top: 250px; width: 940px; height: 1040px; border-radius: 34px; overflow: hidden;
+        border: 10px solid #FFFFFF; box-shadow: 0 30px 70px #000a, 0 0 0 3px #ffffff30; background: #222; }
+.card .zoom { position: absolute; inset: 0; }
+.card img { position: absolute; left: 0; width: 940px; height: 1671px; }
+.blank { position: absolute; inset: 0; background: #808080; }
+.chip { position: absolute; padding: 10px 28px; border-radius: 40px; font-family: 'Black Han Sans'; font-size: 44px;
+        color: #0C0820; background: #FFE14D; box-shadow: 0 6px 0 #0007; white-space: nowrap; }
+.stamp { position: absolute; left: 50%; padding: 16px 48px; border-radius: 60px; color: #FFFFFF;
+         background: linear-gradient(90deg, #FF4FA3, #8B5CF6); font-family: 'Black Han Sans'; font-size: 66px;
+         white-space: nowrap; box-shadow: 0 10px 0 #0008, 0 0 40px #FF4FA388; }
+.glass { position: absolute; border-radius: 30px; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2);
+         box-shadow: 0 20px 50px #0006; }
+.grad { background: linear-gradient(100deg, #FFE14D 0%, #FF4FA3 55%, #3DE0FF 100%); -webkit-background-clip: text;
+        background-clip: text; color: transparent; }
+.label { font-family: 'Do Hyeon'; color: #FFFFFF; }
+#t1-st { opacity: 0; }</style>
+<div id="root" data-composition-id="test1" data-width="1080" data-height="1920">
+<div class="wrap" id="test1-w"><div id="t1-card" class="card"><div id="t1-zoom" class="zoom"><img id="t1-a" src="assets/img/cafe_a.jpg" style="top:-174px;"><img id="t1-b" src="assets/img/cafe_b.jpg" style="top:-174px; opacity:0;"><div id="t1-blank" class="blank" style="opacity:0;"></div><svg style="position:absolute; left:0; top:0; width:940px; height:1671px;" viewBox="0 0 940 1671"><circle class="t1-ping" cx="413" cy="280" r="165" fill="none" stroke="#FFE14D" stroke-width="10"/><circle class="t1-ping" cx="413" cy="280" r="165" fill="none" stroke="#FFE14D" stroke-width="10"/></svg></div></div><div id="t1-ab" class="chip" style="left:40px; top:212px; font-size:50px; padding:8px 30px;"><span id="t1-abt">A</span></div><div id="t1-clock" style="position:absolute; left:880px; top:186px; width:160px; height:160px;"><svg viewBox="0 0 160 160" style="position:absolute; inset:0;"><circle cx="80" cy="80" r="70" fill="#0C0820" stroke="#ffffff30" stroke-width="12"/><circle id="t1-arc" cx="80" cy="80" r="70" fill="none" stroke="#FFE14D" stroke-width="12" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="0" transform="rotate(-90 80 80)"/></svg><div id="t1-num" style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'Black Han Sans'; font-size:66px; color:#FFFFFF;">6</div></div><div id="t1-st" class="stamp" style="top:1150px;">시계가 통째로 사라짐!</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#test1-w", {opacity: 0, y: 50, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out"}, 0);
+tl.set("#t1-blank", {opacity: 1}, 1.15);
+tl.set("#t1-blank", {opacity: 0}, 1.30);
+tl.set("#t1-b", {opacity: 1}, 1.30);
+tl.set("#t1-abt", {textContent: "B"}, 1.30);
+tl.set("#t1-blank", {opacity: 1}, 2.10);
+tl.set("#t1-blank", {opacity: 0}, 2.25);
+tl.set("#t1-b", {opacity: 0}, 2.25);
+tl.set("#t1-abt", {textContent: "A"}, 2.25);
+tl.set("#t1-blank", {opacity: 1}, 3.05);
+tl.set("#t1-blank", {opacity: 0}, 3.20);
+tl.set("#t1-b", {opacity: 1}, 3.20);
+tl.set("#t1-abt", {textContent: "B"}, 3.20);
+tl.set("#t1-blank", {opacity: 1}, 4.00);
+tl.set("#t1-blank", {opacity: 0}, 4.15);
+tl.set("#t1-b", {opacity: 0}, 4.15);
+tl.set("#t1-abt", {textContent: "A"}, 4.15);
+tl.set("#t1-blank", {opacity: 1}, 4.95);
+tl.set("#t1-blank", {opacity: 0}, 5.10);
+tl.set("#t1-b", {opacity: 1}, 5.10);
+tl.set("#t1-abt", {textContent: "B"}, 5.10);
+tl.set("#t1-blank", {opacity: 1}, 5.90);
+tl.set("#t1-blank", {opacity: 0}, 6.05);
+tl.set("#t1-b", {opacity: 0}, 6.05);
+tl.set("#t1-abt", {textContent: "A"}, 6.05);
+tl.set("#t1-blank", {opacity: 1}, 6.85);
+tl.set("#t1-blank", {opacity: 0}, 7.00);
+tl.set("#t1-b", {opacity: 1}, 7.00);
+tl.set("#t1-abt", {textContent: "B"}, 7.00);
+tl.set("#t1-b", {opacity: 0}, 7.80);
+tl.set("#t1-abt", {textContent: "A"}, 7.80);
+tl.fromTo("#t1-arc", {strokeDashoffset: 0}, {strokeDashoffset: 440, duration: 7.45, ease: "none"}, 0.35);
+tl.set("#t1-num", {textContent: "7"}, 0.80);
+tl.set("#t1-num", {textContent: "6"}, 1.80);
+tl.set("#t1-num", {textContent: "5"}, 2.80);
+tl.set("#t1-num", {textContent: "4"}, 3.80);
+tl.set("#t1-num", {textContent: "3"}, 4.80);
+tl.set("#t1-num", {textContent: "2"}, 5.80);
+tl.set("#t1-num", {textContent: "1"}, 6.80);
+tl.set("#t1-num", {textContent: "0"}, 7.80);
+tl.to("#t1-clock", {opacity: 0, duration: 0.25}, 7.90);
+tl.fromTo(".t1-ping", {opacity: 0, scale: 1.8, transformOrigin: "413px 280px"}, {opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)", stagger: 0.12}, 7.80);
+tl.fromTo("#t1-zoom", {scale: 1}, {scale: 1.45, transformOrigin: "413px 280px", duration: 0.7, ease: "power2.inOut"}, 8.10);
+tl.set("#t1-b", {opacity: 1}, 8.80);
+tl.set("#t1-abt", {textContent: "B"}, 8.80);
+tl.set("#t1-b", {opacity: 0}, 9.40);
+tl.set("#t1-abt", {textContent: "A"}, 9.40);
+tl.set("#t1-b", {opacity: 1}, 10.00);
+tl.set("#t1-abt", {textContent: "B"}, 10.00);
+tl.set("#t1-b", {opacity: 0}, 10.60);
+tl.set("#t1-abt", {textContent: "A"}, 10.60);
+tl.fromTo("#t1-card", {rotation: -1.5}, {rotation: 1.2, duration: 7.80, ease: "sine.inOut"}, 0);
+tl.fromTo("#t1-st", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.35, ease: "back.out(2)"}, 8.80);
+window.__timelines["test1"] = tl;
+</script>
+</template>
