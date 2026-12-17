@@ -1,6 +1,5 @@
-"""Shorts thumbnail (1080x1920 PNG): the Stroop word 「초록」 in red ink, big, with the title chosen by the user before
-the thumbnail was made: 「이 글자 무슨 색이에요? 10초 뇌 테스트」. Drawn as HTML (same fonts and colours as the video)
-and screenshotted with Playwright."""
+"""Shorts thumbnail (1080x1920 PNG): the blind-spot test card (cross + dot) with the title chosen by the user before
+the thumbnail was made: 「눈 감고 따라 해 보세요, 점이 사라집니다」. HTML screenshotted with Playwright."""
 import os
 import subprocess
 
@@ -8,7 +7,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "..", "thumbnail")
 FONTS = os.path.abspath(os.path.join(ROOT, "..", "hf", "assets", "fonts"))
 
-FIG = ('<text x="540" y="1230" font-family="Black Han Sans" font-size="380" fill="#FF4545" text-anchor="middle">초록</text>')
+FIG = ('<rect x="40" y="760" width="1000" height="520" rx="36" fill="#F7F7F2"/>'
+       '<line x1="145" y1="1020" x2="215" y2="1020" stroke="#111" stroke-width="12"/>'
+       '<line x1="180" y1="985" x2="180" y2="1055" stroke="#111" stroke-width="12"/>'
+       '<circle cx="900" cy="1020" r="46" fill="#111"/>'
+       '<circle cx="900" cy="1020" r="86" fill="none" stroke="#FF5D8F" stroke-width="10" stroke-dasharray="20 12"/>')
 
 HTML = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face {{ font-family: 'Black Han Sans'; src: url('file://{FONTS}/BlackHanSans-Regular.ttf'); }}
@@ -29,10 +32,10 @@ body {{ background:
 svg {{ position: absolute; left: 0; top: 0; }}
 </style></head><body>
 <div class="label">뇌의 비밀</div>
-<div class="t1" style="font-size:104px; top:320px;">이 글자 무슨 색이에요?</div>
-<div class="t2">10초 뇌 테스트</div>
+<div class="t1" style="font-size:96px; top:320px;">눈 감고 따라 해 보세요</div>
+<div class="t2" style="top:470px; font-size:116px;">점이 사라집니다</div>
 <svg width="1080" height="1920" viewBox="0 0 1080 1920">{FIG}</svg>
-<div class="pill">글자 말고 색깔을 말하세요</div>
+<div class="pill">왼눈 감고 ✚만 보기</div>
 </body></html>"""
 
 SHOT = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();"

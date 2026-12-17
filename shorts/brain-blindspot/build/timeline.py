@@ -26,7 +26,7 @@ LINES = [
     "끊긴 자리가 이어져 보이죠?\n뇌가 그려 넣은 거예요",
     "1660년대 프랑스 과학자\n마리오트가 처음 알아냈어요",
     "재밌게도 문어 눈에는\n맹점이 없어요",
-    "신경이 망막 뒤로 지나가서\n구멍이 생기지 않거든요",
+    "신경이 빛 세포 뒤로 지나가서\n구멍이 생기지 않거든요",
     "더 많은 뇌의 비밀이 궁금하다면\n구독해 주세요",
 ]
 # extra silence before a line (seconds): time for the viewer to try the test, and breaths at scene changes

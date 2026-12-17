@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
-# Rebuild the Stroop Short (뇌의 비밀 2화) end to end:
+# Rebuild the blind-spot Short (뇌의 비밀 3화) end to end:
 # timeline -> HyperFrames project (../hf) -> narration (Google TTS) -> earshot sounds -> mix -> thumbnail
 # -> HyperFrames render (silent) -> thumbnail intro 1.5 s + soundtrack, loudness-normalised MP4.
 set -euo pipefail
 MODE="${1:-}"
 cd "$(dirname "$0")"
 
+python3 timeline.py
+python3 gen_narration.py >/dev/null   # first pass caches the clips so timeline.py can time from them
 python3 timeline.py
 python3 gen_hf.py
 python3 gen_narration.py   # Google Cloud TTS (GOOGLE_TTS_API_KEY); cached in tts/
@@ -29,6 +31,6 @@ if [ "$MODE" = "--render" ]; then
 [1:a]aformat=sample_rates=48000:channel_layouts=stereo[ma];[iv][3:a][mv][ma]concat=n=2:v=1:a=1[v][a0];\
 [a0]loudnorm=I=-14:TP=-1.5:LRA=11,volume=1.8dB,alimiter=limit=0.84:level=false[a]" \
     -map "[v]" -map "[a]" -c:v libx264 -profile:v main -level 4.1 -pix_fmt yuv420p -crf 19 \
-    -c:a aac -b:a 192k -ar 48000 -movflags +faststart ../video/brain-stroop-shorts.mp4
+    -c:a aac -b:a 192k -ar 48000 -movflags +faststart ../video/brain-blindspot-shorts.mp4
   rm -f ../video/raw.mp4
 fi

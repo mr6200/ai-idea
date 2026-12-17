@@ -23,7 +23,7 @@ const tl = gsap.timeline({ paused: true });
 tl.fromTo("#eye-fig", {opacity: 0, scale: 0.9, transformOrigin: "540px 760px"}, {opacity: 1, scale: 1, duration: 0.5}, 0.1);
 tl.fromTo("#eye-hole", {attr: {r: 34}}, {attr: {r: 50}, duration: 0.5, yoyo: true, repeat: 3}, 1.20);
 tl.fromTo("#eye-st", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 1.80);
-tl.fromTo("#eye-moons", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4}, 4.60);
+tl.fromTo("#eye-moons", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4}, 4.40);
 window.__timelines["eye"] = tl;
 </script>
 </template>

@@ -20,15 +20,15 @@
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-tl.fromTo("#t1-s1", {opacity: 0, xPercent: -50, y: 20}, {opacity: 1, xPercent: -50, y: 0, duration: 0.3}, 3.90);
-tl.to("#t1-s1", {opacity: 0, duration: 0.2}, 6.30);
-tl.fromTo("#t1-s2", {opacity: 0, xPercent: -50, y: 20}, {opacity: 1, xPercent: -50, y: 0, duration: 0.3}, 6.50);
+tl.fromTo("#t1-s1", {opacity: 0, xPercent: -50, y: 20}, {opacity: 1, xPercent: -50, y: 0, duration: 0.3}, 3.50);
+tl.to("#t1-s1", {opacity: 0, duration: 0.2}, 6.40);
+tl.fromTo("#t1-s2", {opacity: 0, xPercent: -50, y: 20}, {opacity: 1, xPercent: -50, y: 0, duration: 0.3}, 6.60);
 tl.to("#t1-s2", {opacity: 0, duration: 0.2}, 9.30);
 tl.fromTo("#t1-s3", {opacity: 0, xPercent: -50, y: 20}, {opacity: 1, xPercent: -50, y: 0, duration: 0.3}, 9.50);
-tl.to("#t1-s3", {opacity: 0, duration: 0.2}, 19.80);
-tl.to("#t1-q", {opacity: 0, duration: 0.2}, 19.60);
-tl.fromTo("#t1-ring", {opacity: 0, attr: {r: 110}}, {opacity: 1, attr: {r: 80}, duration: 0.4}, 19.80);
-tl.fromTo("#t1-st", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 19.80);
+tl.to("#t1-s3", {opacity: 0, duration: 0.2}, 18.80);
+tl.to("#t1-q", {opacity: 0, duration: 0.2}, 18.60);
+tl.fromTo("#t1-ring", {opacity: 0, attr: {r: 110}}, {opacity: 1, attr: {r: 80}, duration: 0.4}, 18.80);
+tl.fromTo("#t1-st", {opacity: 0, scale: 1.6, xPercent: -50}, {opacity: 1, scale: 1, xPercent: -50, duration: 0.3, ease: "back.out(2.5)"}, 18.80);
 window.__timelines["test1"] = tl;
 </script>
 </template>

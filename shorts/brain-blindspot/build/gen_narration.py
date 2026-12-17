@@ -31,6 +31,8 @@ SPOKEN = {
     "「": "",   # quote marks are for the subtitles only; Chirp read them as a stray syllable
     "」": "",
     "km": "킬로미터",
+    "바로 맹점이에요": "바로 맹쩜이에요",            # 3화: 「맹잠」으로 들려서 실제 발음대로
+    "문어 눈에는 맹점이": "문어 눈에는, 맹점이",   # 3화: 「냉점」으로 들려서 쉼을 둠
     "kg": "킬로그램",
     "mm": "밀리미터",
     "GPS": "지피에스",

@@ -9,11 +9,10 @@ from timeline import CUES, SCENES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 EP = os.path.dirname(ROOT)
-VIDEO = os.path.join(EP, "video", "brain-stroop-shorts.mp4")
+VIDEO = os.path.join(EP, "video", "brain-blindspot-shorts.mp4")
 FONT = os.path.join(EP, "hf", "assets", "fonts", "DoHyeon-Regular.ttf")
 INTRO = 1.5
-NAMES = {"hook": "도전", "sq": "연습 ① 색깔 네모", "match": "연습 ② 글자 = 색", "test": "실전", "slow": "스트룹 효과",
-         "why": "왜 느려질까", "use": "주의력 검사", "final": "마지막 도전", "end": "마무리"}
+NAMES = {"test1": "체험 ① 점 사라지기", "eye": "맹점이란", "why": "왜 몰랐을까", "test2": "체험 ② 끊어진 선", "hist": "마리오트", "octo": "문어 눈", "end": "마무리"}
 
 
 def frame(t, path):
@@ -39,8 +38,8 @@ def main():
     sheet = Image.new("RGB", (cols * cw + 40, rows * ch + 140), "#16181c")
     d = ImageDraw.Draw(sheet)
     big, small = ImageFont.truetype(FONT, 40), ImageFont.truetype(FONT, 22)
-    d.text((30, 30), "이 글자 무슨 색이에요? 10초 뇌 테스트 - 뇌의 비밀 2화 콘티", font=big, fill="#ffffff")
-    d.text((30, 85), "58초 (+ 썸네일 1.5초) / 1080x1920 / HyperFrames 그래픽 + earshot 효과음 / 내레이션 ko-KR-Chirp3-HD-Charon",
+    d.text((30, 30), "눈 감고 따라 해 보세요, 점이 사라집니다 - 뇌의 비밀 3화 콘티", font=big, fill="#ffffff")
+    d.text((30, 85), "59초 (+ 썸네일 1.5초) / 1080x1920 / HyperFrames 그래픽 + earshot 효과음 / 내레이션 ko-KR-Chirp3-HD-Charon",
            font=small, fill="#f2c14e")
     tmp = os.path.join(ROOT, "_sb.png")
     for i, (sid, (s, e)) in enumerate(SCENES.items()):

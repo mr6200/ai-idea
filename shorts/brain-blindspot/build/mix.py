@@ -1,4 +1,4 @@
-"""Mix the soundtrack of the Stroop Short (48 kHz stereo WAV): narration + earshot music bed + earshot sound effects on the visible actions.
+"""Mix the soundtrack of the blind-spot Short (48 kHz stereo WAV): narration + earshot music bed + earshot sound effects on the visible actions.
 
 Sounds come from earshot (`earshot make --sound <design id>`, rendered into sfx/ by build_all.sh); every event below is
 tied to a reveal in gen_hf.py (absolute seconds). The bed (bed/playful, a seamless 16 s loop) sits low under the voice.
@@ -9,22 +9,23 @@ import numpy as np
 import soundfile as sf
 import soxr
 
-from timeline import DURATION
+from timeline import C, CE, DURATION, SCENES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SR = 48000
 
 # (file, absolute second, gain dB). Whooshes start before the cut so their peak (about 0.7 s in) lands on it.
-CUTS = (6.4, 12.3, 17.6, 25.2, 31.3, 41.6, 44.8, 50.2)
-ITEMS = ([9.3 + 0.42 * i for i in range(6)] + [14.7 + 0.42 * i for i in range(6)]
-         + [20.6 + 0.62 * i for i in range(6)] + [47.2 + 0.42 * i for i in range(6)])
-TICKS = [20.6 + 0.5 * i for i in range(9)] + [47.2 + 0.5 * i for i in range(6)]  # stopwatch while the timer drains
+CUTS = [start for start, _ in list(SCENES.values())[1:]]
+ST = {sid: start for sid, (start, _) in SCENES.items()}
+TRY1 = [CE[3] + 0.4 + 0.5 * i for i in range(int((C[4] - CE[3] - 0.6) / 0.5))]     # viewer moving the phone (test 1)
+TRY2 = [CE[10] + 0.4 + 0.5 * i for i in range(int((C[11] - CE[10] - 0.6) / 0.5))]  # test 2
 EVENTS = ([("whoosh", t - 0.7, -14) for t in CUTS]
-          + [("click", t, -13) for t in ITEMS]                                       # each square / word appears
-          + [("stopwatch", t, -20) for t in TICKS]
-          + [("reveal", 27.1, -10), ("wrong", 36.25, -9), ("pop", 38.6, -9), ("pop", 41.8, -9),
-             ("reveal", 53.0, -10)]
-          + [("click", 53.8, -12), ("click", 54.2, -12)])                           # subscribe taps
+          + [("click", C[i], -12) for i in (1, 2, 3)]                               # step notes
+          + [("stopwatch", t, -20) for t in TRY1 + TRY2]
+          + [("reveal", C[5], -10), ("pop", C[6] + 1.0, -10), ("correct", C[6] + 1.6, -11), ("pop", C[7] + 0.4, -10),
+             ("pop", C[9] + 0.4, -10), ("pop", C[9] + 2.0, -10), ("reveal", C[11], -10), ("pop", ST["hist"] + 0.2, -10),
+             ("pop", C[14], -10), ("pop", C[14] + 1.2, -10), ("reveal", ST["end"] + 0.2, -10)]
+          + [("click", ST["end"] + 1.2, -12), ("click", ST["end"] + 1.6, -12)])      # subscribe taps
 
 
 def load(name):
