@@ -1,0 +1,541 @@
+[
+ {
+  "id": "S01",
+  "start": 0.0,
+  "end": 3.65,
+  "parts": [
+   {
+    "name": "video",
+    "anim": {
+     "type": "video",
+     "clips": [
+      "S01"
+     ]
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "t1",
+    "anim": {
+     "type": "pop",
+     "at": 0.15,
+     "anchor": [
+      540,
+      310
+     ]
+    }
+   },
+   {
+    "name": "t2",
+    "anim": {
+     "type": "stamp",
+     "at": 1.5,
+     "anchor": [
+      540,
+      450
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "start": 3.65,
+  "end": 7.15,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "photos/printout.jpg",
+     "z": [
+      100,
+      112
+     ],
+     "pan": [
+      40,
+      0
+     ],
+     "dur": 3.7
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "tag",
+    "anim": {
+     "type": "fade",
+     "at": 0.1
+    }
+   },
+   {
+    "name": "m",
+    "anim": {
+     "type": "slideL",
+     "at": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "start": 7.15,
+  "end": 11.35,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "S03_a",
+     "z": [
+      104,
+      112
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 4.4
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "b",
+    "anim": {
+     "type": "slideL",
+     "at": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "start": 11.35,
+  "end": 17.45,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "photos/printout_code.jpg",
+     "z": [
+      100,
+      106
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 6.3
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "tag",
+    "anim": {
+     "type": "fade",
+     "at": 0.1
+    }
+   },
+   {
+    "name": "bars",
+    "anim": {
+     "type": "wipeU",
+     "at": 0.6,
+     "dur": 1.4
+    }
+   },
+   {
+    "name": "u",
+    "anim": {
+     "type": "slideL",
+     "at": 2.6
+    }
+   }
+  ]
+ },
+ {
+  "id": "S05",
+  "start": 17.45,
+  "end": 22.05,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "S05_d",
+     "z": [
+      104,
+      112
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 4.8
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "t",
+    "anim": {
+     "type": "stamp",
+     "at": 2.3,
+     "anchor": [
+      540,
+      450
+     ]
+    }
+   },
+   {
+    "name": "n",
+    "anim": {
+     "type": "slideL",
+     "at": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "S06",
+  "start": 22.05,
+  "end": 30.75,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "S06_b",
+     "z": [
+      104,
+      116
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 8.9
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "f",
+    "anim": {
+     "type": "stamp",
+     "at": 0.5,
+     "anchor": [
+      540,
+      470
+     ]
+    }
+   },
+   {
+    "name": "h",
+    "anim": {
+     "type": "slideL",
+     "at": 1.6
+    }
+   },
+   {
+    "name": "e",
+    "anim": {
+     "type": "slideL",
+     "at": 4.85
+    }
+   }
+  ]
+ },
+ {
+  "id": "S07",
+  "start": 30.75,
+  "end": 36.55,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "S07_a",
+     "z": [
+      104,
+      112
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 6.0
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "h2",
+    "anim": {
+     "type": "slideL",
+     "at": 0.2
+    }
+   },
+   {
+    "name": "o",
+    "anim": {
+     "type": "stamp",
+     "at": 4.2,
+     "anchor": [
+      540,
+      1180
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "S08",
+  "start": 36.55,
+  "end": 42.3,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "photos/sagittarius.png",
+     "z": [
+      100,
+      106
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 5.95
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "tag",
+    "anim": {
+     "type": "fade",
+     "at": 0.1
+    }
+   },
+   {
+    "name": "r",
+    "anim": {
+     "type": "pop",
+     "at": 0.6,
+     "anchor": [
+      465,
+      838
+     ]
+    }
+   },
+   {
+    "name": "n",
+    "anim": {
+     "type": "slideL",
+     "at": 3.6
+    }
+   }
+  ]
+ },
+ {
+  "id": "S09",
+  "start": 42.3,
+  "end": 46.65,
+  "parts": [
+   {
+    "name": "video",
+    "anim": {
+     "type": "video",
+     "clips": [
+      "S09"
+     ]
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "h",
+    "anim": {
+     "type": "slideL",
+     "at": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "S10",
+  "start": 46.65,
+  "end": 50.05,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "photos/magnetar.jpg",
+     "z": [
+      100,
+      108
+     ],
+     "pan": [
+      0,
+      0
+     ],
+     "dur": 3.6
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "tag",
+    "anim": {
+     "type": "fade",
+     "at": 0.1
+    }
+   },
+   {
+    "name": "n",
+    "anim": {
+     "type": "slideL",
+     "at": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "id": "S11",
+  "start": 50.05,
+  "end": 52.4,
+  "parts": [
+   {
+    "name": "still",
+    "anim": {
+     "type": "kenburns",
+     "src": "photos/printout.jpg",
+     "z": [
+      106,
+      112
+     ],
+     "pan": [
+      40,
+      0
+     ],
+     "dur": 2.55
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "tag",
+    "anim": {
+     "type": "fade",
+     "at": 0.1
+    }
+   },
+   {
+    "name": "n",
+    "anim": {
+     "type": "stamp",
+     "at": 0.4,
+     "anchor": [
+      540,
+      1180
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "S12",
+  "start": 52.4,
+  "end": 58.0,
+  "parts": [
+   {
+    "name": "video",
+    "anim": {
+     "type": "video",
+     "clips": [
+      "S12"
+     ]
+    }
+   },
+   {
+    "name": "shade",
+    "anim": {
+     "type": "none"
+    }
+   },
+   {
+    "name": "t",
+    "anim": {
+     "type": "pop",
+     "at": 0.15,
+     "anchor": [
+      540,
+      300
+     ]
+    }
+   },
+   {
+    "name": "sub",
+    "anim": {
+     "type": "pop",
+     "at": 0.5,
+     "anchor": [
+      540,
+      490
+     ]
+    }
+   }
+  ]
+ }
+]
