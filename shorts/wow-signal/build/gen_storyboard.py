@@ -47,7 +47,7 @@ def main():
   @media (max-width:900px) {{ .grid {{ grid-template-columns:1fr; padding:12px 16px; }} header {{ padding:20px 16px 4px; }} }}
 </style></head><body>
 <header><h1>우주에서 딱 한 번 온 신호 — 12장면 콘티</h1>
-<div class="meta">54초 (+ 썸네일 1.5초) · 1080×1920 · 30fps · 자막 y=1480 · 내레이션 ko-KR-Chirp3-HD-Charon · 세계의 미스터리 · 실사 다큐 (실제 사진 7장면 + 영상 3장면 + AI 사진 3장면) (Seedream 4.0 사진 → WAN 2.2 영상)</div></header>
+<div class="meta">58초 (+ 썸네일 1.5초) · 1080×1920 · 30fps · 자막 y=1480 · 내레이션 ko-KR-Chirp3-HD-Charon · 세계의 미스터리 · 실사 다큐 (실제 자료 5장면 + AI 영상 3장면 + AI 사진 4장면) (Seedream 4.0 사진 → WAN 2.2 영상)</div></header>
 <div class="grid">{''.join(cards)}</div></body></html>"""
     out = os.path.join(EP, "storyboard.html")
     with open(out, "w") as f:
